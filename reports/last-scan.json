@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-11-28T18:22:35.461Z",
-  "generatedAtKst": "2026-11-29 03:22:35 KST",
+  "generatedAt": "2026-11-28T18:52:41.508Z",
+  "generatedAtKst": "2026-11-29 03:52:41 KST",
   "summary": {
     "total": 24,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9670
+          "count": 9671
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 9738
+      "count": 9739
     },
     {
       "name": "skarndaudwls1",
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9533,
+        "commitCount": 9534,
         "authors": [
           {
-            "count": 9533,
+            "count": 9534,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "41c0d91c41",
+          "hash": "c6f3697dda",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-11-29T02:52:33+09:00",
+          "date": "2026-11-29T03:22:39+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9533개 커밋, 상위 계정: gosky(9533), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9534개 커밋, 상위 계정: gosky(9534), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9533",
-        "Git 상위 계정: gosky(9533)"
+        "Git 커밋 수: 9534",
+        "Git 상위 계정: gosky(9534)"
       ]
     },
     {
@@ -2142,7 +2142,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 15 hours",
+            "status": "Up 16 hours",
             "ports": ""
           }
         ],
@@ -2387,7 +2387,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 15 hours",
+            "status": "Up 16 hours",
             "ports": ""
           }
         ],
