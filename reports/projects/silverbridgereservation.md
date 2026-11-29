@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeReservation`
 - 분류: 백엔드
-- 점검 시각: 2026-11-29 11:54:19 KST
+- 점검 시각: 2026-11-29 12:24:25 KST
 
 ## 추정 기술 스택
 
