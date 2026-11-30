@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeBe`
 - 분류: 백엔드
-- 점검 시각: 2026-12-01 01:01:30 KST
+- 점검 시각: 2026-12-01 01:31:36 KST
 
 ## 추정 기술 스택
 
@@ -36,7 +36,7 @@
 
 ## 주요 폴더 구조
 
-- 파일 개수: 425
+- 파일 개수: 429
 - 디렉토리 개수: 35
 - 주요 폴더: db, docs, gradle, src, tools
 - 주요 경로: src, src/integrationTest, src/integrationTest/java, src/integrationTest/java/kr, src/integrationTest/java/kr/silverbridge, src/integrationTest/java/kr/silverbridge/main, src/integrationTest/java/kr/silverbridge/main/domain, src/integrationTest/java/kr/silverbridge/main/global, src/integrationTest/java/kr/silverbridge/main/migration, src/integrationTest/java/kr/silverbridge/main/support, src/main, src/main/java, src/main/java/kr, src/main/java/kr/silverbridge, src/main/java/kr/silverbridge/main, src/main/java/kr/silverbridge/main/domain, src/main/java/kr/silverbridge/main/global, src/main/resources, src/main/resources/db, src/main/resources/db/migration
@@ -57,25 +57,25 @@
 ## Git 커밋 현황
 
 - 브랜치: dev
-- 총 커밋 수: 1980
+- 총 커밋 수: 1993
 - 계정별 커밋 수:
-  - skarndaudwls1 <skarndaudwls@gmail.com>: 1598
+  - skarndaudwls1 <skarndaudwls@gmail.com>: 1610
   - skarndaudwls1 <skarndaudwls1@gmail.com>: 65
   - gosky <lovesky00317@gmail.com>: 4
   - gosky <gosky@gosky.kr>: 2
   - Jaehe-he <hywuljh1@naver.com>: 1
-- 최근 커밋: d4ba35ca / namgung <skarndaudwls@gmail.com> / Merge pull request #529 from Dongyang-Mirae-University-software/infra/gosky-dev-api-jvm-flags
+- 최근 커밋: d5f0173c / namgung <skarndaudwls@gmail.com> / Merge pull request #530 from Dongyang-Mirae-University-software/test/audit-d-followup-tests-docs
 
 ## 최근 수정 파일
 
-- docs/audit-index.md (2026-11-28 11:55:37 KST)
-- docs/progress.md (2026-11-28 11:55:37 KST)
-- CLAUDE.md (2026-11-28 11:55:37 KST)
-- docker-compose.dev.yml (2026-11-28 11:55:37 KST)
-- docs/(2026-11-24) audit-connection-ward-relation.md (2026-11-28 11:55:37 KST)
-- docs/(2026-11-27) audit-companion-followup-live-fix.md (2026-11-28 11:55:37 KST)
-- docs/(2026-11-27) audit-companion-followup-nael-scope.md (2026-11-28 11:55:37 KST)
-- docs/(2026-11-27) audit-companion-followup-past-form.md (2026-11-28 11:55:37 KST)
+- docs/audit-index.md (2026-12-01 01:08:19 KST)
+- docs/progress.md (2026-12-01 01:08:19 KST)
+- src/main/resources/application.yaml (2026-12-01 01:08:19 KST)
+- docs/(2026-11-28) audit-full-2026-11-end.md (2026-12-01 01:08:19 KST)
+- docs/(2026-11-28) infra-gosky-memory.md (2026-12-01 01:08:19 KST)
+- docs/(2026-11-29) audit-ai-overdose-emergency.md (2026-12-01 01:08:19 KST)
+- docs/(2026-11-30) audit-ai-overdose-emergency-recheck.md (2026-12-01 01:08:19 KST)
+- docs/(2026-12-01) fix-audit-d-tests-docs.md (2026-12-01 01:08:19 KST)
 
 ## 점검 결과 요약
 
@@ -83,5 +83,5 @@
 - 기술 추정: Java, Spring, Frontend, Backend
 - DB 사용 추정: PostgreSQL, Redis
 - 실행 상태: 실행 중
-- Git 커밋 수: 1980
-- Git 상위 계정: skarndaudwls1(1598), skarndaudwls1(65), gosky(4)
+- Git 커밋 수: 1993
+- Git 상위 계정: skarndaudwls1(1610), skarndaudwls1(65), gosky(4)

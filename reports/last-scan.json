@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-11-30T16:01:28.440Z",
-  "generatedAtKst": "2026-12-01 01:01:28 KST",
+  "generatedAt": "2026-11-30T16:31:34.501Z",
+  "generatedAtKst": "2026-12-01 01:31:34 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9761
+          "count": 9762
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,21 +30,21 @@
           "count": 17
         }
       ],
-      "count": 9829
+      "count": 9830
     },
     {
       "name": "skarndaudwls1",
       "emails": [
         {
           "email": "skarndaudwls@gmail.com",
-          "count": 2589
+          "count": 2601
         },
         {
           "email": "skarndaudwls1@gmail.com",
           "count": 89
         }
       ],
-      "count": 2678
+      "count": 2690
     },
     {
       "name": "YUNA0222",
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9624,
+        "commitCount": 9625,
         "authors": [
           {
-            "count": 9624,
+            "count": 9625,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "473f59c145",
+          "hash": "1fce76b5d3",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-01T00:31:26+09:00",
+          "date": "2026-12-01T01:01:32+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9624개 커밋, 상위 계정: gosky(9624), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9625개 커밋, 상위 계정: gosky(9625), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9624",
-        "Git 상위 계정: gosky(9624)"
+        "Git 커밋 수: 9625",
+        "Git 상위 계정: gosky(9625)"
       ]
     },
     {
@@ -2277,7 +2277,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 12 minutes",
+            "status": "Up 42 minutes",
             "ports": ""
           }
         ],
@@ -2522,7 +2522,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 12 minutes",
+            "status": "Up 42 minutes",
             "ports": ""
           }
         ],
@@ -2735,7 +2735,7 @@
         }
       ],
       "structure": {
-        "fileCount": 425,
+        "fileCount": 429,
         "dirCount": 35,
         "mainFolders": [
           "db",
@@ -2831,10 +2831,10 @@
       "git": {
         "isRepo": true,
         "branch": "dev",
-        "commitCount": 1980,
+        "commitCount": 1993,
         "authors": [
           {
-            "count": 1598,
+            "count": 1610,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2860,46 +2860,46 @@
           }
         ],
         "latestCommit": {
-          "hash": "d4ba35ca",
+          "hash": "d5f0173c",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-11-28T11:55:25+09:00",
-          "subject": "Merge pull request #529 from Dongyang-Mirae-University-software/infra/gosky-dev-api-jvm-flags"
+          "date": "2026-12-01T01:07:55+09:00",
+          "subject": "Merge pull request #530 from Dongyang-Mirae-University-software/test/audit-d-followup-tests-docs"
         },
-        "summary": "총 1980개 커밋, 상위 계정: skarndaudwls1(1598), skarndaudwls1(65), gosky(4), 최근: Merge pull request #529 from Dongyang-Mirae-University-software/infra/gosky-dev-api-jvm-flags"
+        "summary": "총 1993개 커밋, 상위 계정: skarndaudwls1(1610), skarndaudwls1(65), gosky(4), 최근: Merge pull request #530 from Dongyang-Mirae-University-software/test/audit-d-followup-tests-docs"
       },
       "recentFiles": [
         {
           "path": "docs/audit-index.md",
-          "modifiedAt": "2026-11-28T02:55:37.073Z"
+          "modifiedAt": "2026-11-30T16:08:19.427Z"
         },
         {
           "path": "docs/progress.md",
-          "modifiedAt": "2026-11-28T02:55:37.073Z"
+          "modifiedAt": "2026-11-30T16:08:19.427Z"
         },
         {
-          "path": "CLAUDE.md",
-          "modifiedAt": "2026-11-28T02:55:37.069Z"
+          "path": "src/main/resources/application.yaml",
+          "modifiedAt": "2026-11-30T16:08:19.427Z"
         },
         {
-          "path": "docker-compose.dev.yml",
-          "modifiedAt": "2026-11-28T02:55:37.069Z"
+          "path": "docs/(2026-11-28) audit-full-2026-11-end.md",
+          "modifiedAt": "2026-11-30T16:08:19.423Z"
         },
         {
-          "path": "docs/(2026-11-24) audit-connection-ward-relation.md",
-          "modifiedAt": "2026-11-28T02:55:37.069Z"
+          "path": "docs/(2026-11-28) infra-gosky-memory.md",
+          "modifiedAt": "2026-11-30T16:08:19.423Z"
         },
         {
-          "path": "docs/(2026-11-27) audit-companion-followup-live-fix.md",
-          "modifiedAt": "2026-11-28T02:55:37.069Z"
+          "path": "docs/(2026-11-29) audit-ai-overdose-emergency.md",
+          "modifiedAt": "2026-11-30T16:08:19.423Z"
         },
         {
-          "path": "docs/(2026-11-27) audit-companion-followup-nael-scope.md",
-          "modifiedAt": "2026-11-28T02:55:37.069Z"
+          "path": "docs/(2026-11-30) audit-ai-overdose-emergency-recheck.md",
+          "modifiedAt": "2026-11-30T16:08:19.423Z"
         },
         {
-          "path": "docs/(2026-11-27) audit-companion-followup-past-form.md",
-          "modifiedAt": "2026-11-28T02:55:37.069Z"
+          "path": "docs/(2026-12-01) fix-audit-d-tests-docs.md",
+          "modifiedAt": "2026-11-30T16:08:19.423Z"
         }
       ],
       "summary": [
@@ -2907,8 +2907,8 @@
         "기술 추정: Java, Spring, Frontend, Backend",
         "DB 사용 추정: PostgreSQL, Redis",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 1980",
-        "Git 상위 계정: skarndaudwls1(1598), skarndaudwls1(65), gosky(4)"
+        "Git 커밋 수: 1993",
+        "Git 상위 계정: skarndaudwls1(1610), skarndaudwls1(65), gosky(4)"
       ]
     },
     {
