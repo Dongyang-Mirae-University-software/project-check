@@ -8,13 +8,13 @@
 - Git 저장소 프로젝트 개수: 16
 - 실행 중인 서비스 개수: 17
 - 꺼져 있는 서비스 개수: 8
-- 마지막 스캔 시간: 2026-12-01 02:31:47 KST
+- 마지막 스캔 시간: 2026-12-01 03:01:53 KST
 
 ## 계정별 커밋 수
 
 | 계정 | 이메일별 커밋 수 | 합산 커밋 수 |
 | --- | --- | ---: |
-| gosky | lovesky00317@gmail.com (9764); gosky@gosky.kr (51); gosky.dev@gmail.com (17) | 9832 |
+| gosky | lovesky00317@gmail.com (9765); gosky@gosky.kr (51); gosky.dev@gmail.com (17) | 9833 |
 | skarndaudwls1 | skarndaudwls@gmail.com (2601); skarndaudwls1@gmail.com (89) | 2690 |
 | YUNA0222 | gold8077@gmail.com (1441); 89885846+yuna0222@users.noreply.github.com (18) | 1459 |
 | Jaehe-he | hywuljh1@naver.com (757) | 757 |
