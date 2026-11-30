@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-11-30T15:31:22.237Z",
-  "generatedAtKst": "2026-12-01 24:31:22 KST",
+  "generatedAt": "2026-11-30T16:01:28.440Z",
+  "generatedAtKst": "2026-12-01 01:01:28 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9760
+          "count": 9761
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,21 +30,21 @@
           "count": 17
         }
       ],
-      "count": 9828
+      "count": 9829
     },
     {
       "name": "skarndaudwls1",
       "emails": [
         {
           "email": "skarndaudwls@gmail.com",
-          "count": 2587
+          "count": 2589
         },
         {
           "email": "skarndaudwls1@gmail.com",
           "count": 89
         }
       ],
-      "count": 2676
+      "count": 2678
     },
     {
       "name": "YUNA0222",
@@ -926,19 +926,19 @@
           {
             "name": "chatsilverbridge-api-1",
             "image": "chatsilverbridge-api:latest",
-            "status": "Up 13 hours",
+            "status": "Up 14 hours",
             "ports": "127.0.0.1:6012->6012/tcp"
           },
           {
             "name": "chatsilverbridge-mysql-1",
             "image": "mysql:8.0",
-            "status": "Up 13 hours (healthy)",
+            "status": "Up 14 hours (healthy)",
             "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
           },
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 13 hours",
+            "status": "Up 14 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1324,7 +1324,7 @@
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 13 hours",
+            "status": "Up 14 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9623,
+        "commitCount": 9624,
         "authors": [
           {
-            "count": 9623,
+            "count": 9624,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "d0eb3f4333",
+          "hash": "473f59c145",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-01T00:01:19+09:00",
+          "date": "2026-12-01T00:31:26+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9623개 커밋, 상위 계정: gosky(9623), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9624개 커밋, 상위 계정: gosky(9624), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9623",
-        "Git 상위 계정: gosky(9623)"
+        "Git 커밋 수: 9624",
+        "Git 상위 계정: gosky(9624)"
       ]
     },
     {
@@ -2277,7 +2277,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 13 hours",
+            "status": "Up 12 minutes",
             "ports": ""
           }
         ],
@@ -2465,7 +2465,7 @@
         }
       ],
       "structure": {
-        "fileCount": 2367,
+        "fileCount": 2368,
         "dirCount": 108,
         "mainFolders": [
           "app",
@@ -2522,7 +2522,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 13 hours",
+            "status": "Up 12 minutes",
             "ports": ""
           }
         ],
@@ -2537,8 +2537,6 @@
           1000,
           1800,
           2000,
-          3599,
-          3600,
           5428,
           5432,
           6012,
@@ -2559,10 +2557,10 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 930,
+        "commitCount": 934,
         "authors": [
           {
-            "count": 456,
+            "count": 458,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2593,46 +2591,46 @@
           }
         ],
         "latestCommit": {
-          "hash": "bdc9c24",
+          "hash": "0ecb67b",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-11-30T11:09:31+09:00",
-          "subject": "Merge pull request #367 from Dongyang-Mirae-University-software/fix/overdose-emergency-variants"
+          "date": "2026-12-01T00:45:53+09:00",
+          "subject": "Merge pull request #369 from Dongyang-Mirae-University-software/fix/overdose-boundary"
         },
-        "summary": "총 930개 커밋, 상위 계정: skarndaudwls1(456), gosky(37), Jaehe-he(34), 최근: Merge pull request #367 from Dongyang-Mirae-University-software/fix/overdose-emergency-variants"
+        "summary": "총 934개 커밋, 상위 계정: skarndaudwls1(458), gosky(37), Jaehe-he(34), 최근: Merge pull request #369 from Dongyang-Mirae-University-software/fix/overdose-boundary"
       },
       "recentFiles": [
         {
-          "path": "tests/test_chat_overdose_variants.py",
-          "modifiedAt": "2026-11-30T02:17:11.111Z"
-        },
-        {
           "path": "app/services/chat_keywords.py",
-          "modifiedAt": "2026-11-30T02:17:11.107Z"
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
         },
         {
-          "path": "app/services/chat_service.py",
-          "modifiedAt": "2026-11-30T02:17:11.107Z"
+          "path": "app/services/companion/review_store.py",
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
         },
         {
-          "path": "data/postgres/pg_wal/000000010000000000000009",
-          "modifiedAt": "2026-11-30T02:13:14.668Z"
+          "path": "app/services/companion/rewrite_counts.py",
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
         },
         {
-          "path": "data/postgres/global/pg_control",
-          "modifiedAt": "2026-11-30T02:13:09.264Z"
+          "path": "docs/companion-team-status.md",
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
         },
         {
-          "path": "data/postgres/pg_multixact/offsets/0000",
-          "modifiedAt": "2026-11-30T02:13:09.264Z"
+          "path": "tests/test_chat_overdose_boundary.py",
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
         },
         {
-          "path": "data/postgres/pg_logical/replorigin_checkpoint",
-          "modifiedAt": "2026-11-30T02:13:09.260Z"
+          "path": "tests/test_chat_overdose_variants.py",
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
         },
         {
-          "path": "data/postgres/pg_subtrans/0000",
-          "modifiedAt": "2026-11-30T02:13:09.260Z"
+          "path": "tests/test_companion_rewrite_counts.py",
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
+        },
+        {
+          "path": "tests/test_review_store.py",
+          "modifiedAt": "2026-11-30T15:48:22.054Z"
         }
       ],
       "summary": [
@@ -2640,8 +2638,8 @@
         "기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, Node.js, fastapi, express, Frontend, Backend, AI",
         "DB 사용 추정: PostgreSQL, SQLite",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 930",
-        "Git 상위 계정: skarndaudwls1(456), gosky(37), Jaehe-he(34)"
+        "Git 커밋 수: 934",
+        "Git 상위 계정: skarndaudwls1(458), gosky(37), Jaehe-he(34)"
       ]
     },
     {
@@ -3514,7 +3512,7 @@
           {
             "name": "silverbridgereservation-reservation-api-1",
             "image": "silverbridgereservation-reservation-api",
-            "status": "Up 13 hours",
+            "status": "Up 14 hours",
             "ports": "127.0.0.1:6015->6015/tcp"
           }
         ],
@@ -4570,13 +4568,13 @@
           {
             "name": "whitehousebe-api-1",
             "image": "whitehousebe-api",
-            "status": "Up 13 hours",
+            "status": "Up 14 hours",
             "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
           },
           {
             "name": "whitehousebe-db-1",
             "image": "postgres:16",
-            "status": "Up 13 hours (healthy)",
+            "status": "Up 14 hours (healthy)",
             "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
           }
         ],
@@ -5023,7 +5021,7 @@
           {
             "name": "whitehousefe-web",
             "image": "whitehousefe-web",
-            "status": "Up 13 hours",
+            "status": "Up 14 hours",
             "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
           }
         ],
