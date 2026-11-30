@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeFe`
 - 분류: 프론트엔드
-- 점검 시각: 2026-11-30 09:58:39 KST
+- 점검 시각: 2026-11-30 10:28:44 KST
 
 ## 추정 기술 스택
 
@@ -37,7 +37,7 @@
 
 ## 주요 폴더 구조
 
-- 파일 개수: 874
+- 파일 개수: 875
 - 디렉토리 개수: 160
 - 주요 폴더: docs, public, scripts, src
 - 주요 경로: public, public/icons, public/icons/push, public/images, src, src/app, src/app/(admin), src/app/(admin)/admin, src/app/(admin)/admin/_components, src/app/(admin)/admin/ai-stats, src/app/(admin)/admin/devices, src/app/(admin)/admin/hospitals, src/app/(admin)/admin/inquiries, src/app/(admin)/admin/members, src/app/(admin)/admin/notices, src/app/(admin)/admin/notifications, src/app/(auth), src/app/(auth)/_components, src/app/(auth)/@modal, src/app/(auth)/@modal/(.)find-email
@@ -71,6 +71,7 @@
 
 ## 최근 수정 파일
 
+- core.31 (2026-11-30 09:58:44 KST)
 - src/app/(guardian)/guardian/wards/_components/GuardianConnectionRequestForm.tsx (2026-11-27 16:09:05 KST)
 - src/app/(guardian)/guardian/wards/_components/GuardianFamily.browser.test.tsx (2026-11-27 16:09:05 KST)
 - src/components/layout/dashboard/Sidebar.module.css (2026-11-27 14:34:28 KST)
@@ -78,7 +79,6 @@
 - src/components/chatbot/ChatHistoryDialog.tsx (2026-11-27 09:44:38 KST)
 - docs/(2026-11-26) audit-fe-1126-changes.md (2026-11-27 09:37:28 KST)
 - src/app/(guardian)/guardian/_components/GuardianDashboardContent.module.css (2026-11-27 09:37:28 KST)
-- src/app/(guardian)/guardian/_components/GuardianDashboardContent.tsx (2026-11-27 09:37:28 KST)
 
 ## 점검 결과 요약
 
