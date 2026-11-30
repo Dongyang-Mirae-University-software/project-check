@@ -1,6 +1,6 @@
 # 데이터베이스 상태
 
-- 스캔 시각: 2026-11-30 10:58:48 KST
+- 스캔 시각: 2026-11-30 11:28:54 KST
 
 | 프로젝트 | DB 사용 여부 | 추정 DB | 실행 상태 | 관련 포트 | 관련 컨테이너 |
 | --- | --- | --- | --- | --- | --- |
@@ -8,25 +8,25 @@
 | AiSilverBridgeSky | 아니오 | 확인 불가 | 실행 중 | 1280, 3099, 4306, 4747, 8000, 14122 | 확인 불가 |
 | backups | 아니오 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 |
 | CharacterAi | 아니오 | 확인 불가 | 정지 | 확인 불가 | 확인 불가 |
-| ChatSilverBridge | 아니오 | 확인 불가 | 정지 | 8010, 8090 | 확인 불가 |
+| ChatSilverBridge | 아니오 | 확인 불가 | 실행 중 | 8010, 8090 | chatsilverbridge-api-1, chatsilverbridge-mysql-1, chatsilverbridgetest-web-1 |
 | ChatSilverBridge-deploy | 예 | MySQL | 실행 중 | 3306, 3307, 6012, 6015, 6516 | 확인 불가 |
-| ChatSilverBridgeTest | 아니오 | 확인 불가 | 정지 | 8010 | 확인 불가 |
+| ChatSilverBridgeTest | 아니오 | 확인 불가 | 실행 중 | 8010 | chatsilverbridgetest-web-1 |
 | docs | 아니오 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 |
 | project-check | 예 | MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle | 실행 중 | 1000, 1024, 1234, 1280, 1400, 1433, 1500, 1521, 2026, 2700, 3306, 5432, 6379, 8080, 8456, 26214, 27017 | 확인 불가 |
 | RemotionVideo | 아니오 | 확인 불가 | 정지 | 1500, 44100 | 확인 불가 |
-| SilverBridgeAi | 아니오 | 확인 불가 | 정지 | 1000, 1234, 1280, 1500, 2026, 2700, 8080, 8456 | 확인 불가 |
-| SilverBridgeAiServer | 예 | PostgreSQL, SQLite | 실행 중 | 1000, 1800, 2000, 2048, 3599, 3600, 4096, 5428, 5432, 6012, 6015, 6017, 6019, 14892, 50000 | 확인 불가 |
-| SilverBridgeBe | 예 | PostgreSQL, Redis | 정지 | 1024, 1536, 2000, 3000, 5173, 5432, 6011, 6013, 6014, 6015, 6379, 6510, 6511, 6513, 6514, 8080, 10000, 10485, 18000, 52428, 60480 | 확인 불가 |
+| SilverBridgeAi | 아니오 | 확인 불가 | 실행 중 | 1000, 1234, 1280, 1500, 2026, 2700, 8080, 8456 | silverbridge-ai-server |
+| SilverBridgeAiServer | 예 | PostgreSQL, SQLite | 실행 중 | 1000, 1800, 2000, 3599, 3600, 5428, 5432, 6012, 6015, 6017, 6019, 14892, 40000, 50000 | silverbridge-ai-server |
+| SilverBridgeBe | 예 | PostgreSQL, Redis | 실행 중 | 1024, 1536, 2000, 3000, 5173, 5432, 6011, 6013, 6014, 6015, 6379, 6510, 6511, 6513, 6514, 8080, 10000, 10485, 18000, 52428, 60480 | 확인 불가 |
 | SilverBridgeFe | 아니오 | 확인 불가 | 실행 중 | 1200, 1900, 2000, 2500, 3000, 6000, 6010, 6015, 6510, 8000, 30000, 31536, 60836 | 확인 불가 |
 | SilverBridgeJH | 아니오 | 확인 불가 | 정지 | 확인 불가 | 확인 불가 |
-| SilverBridgeReservation | 예 | SQLite | 실행 중 | 2026, 5173, 6015, 6017, 6018 | 확인 불가 |
+| SilverBridgeReservation | 예 | SQLite | 실행 중 | 2026, 5173, 6015, 6017, 6018 | silverbridgereservation-reservation-api-1 |
 | SilverBridgeSky | 예 | PostgreSQL, Redis | 실행 중 | 3000, 5432, 6379, 6501, 8000, 8080 | 확인 불가 |
 | SilverBridgeSSOBe | 예 | MySQL, Redis | 실행 중 | 3306, 6379, 6501, 18000, 60480 | 확인 불가 |
-| SilverBridgeStreamTestFe | 아니오 | 확인 불가 | 정지 | 1012, 6018 | 확인 불가 |
+| SilverBridgeStreamTestFe | 아니오 | 확인 불가 | 실행 중 | 1012, 6018 | 확인 불가 |
 | TestSilverBridge | 아니오 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 |
-| WhitehouseBE | 예 | PostgreSQL | 정지 | 5432, 6701, 7084 | 확인 불가 |
-| WhiteHouseBELJH | 예 | PostgreSQL | 정지 | 5432, 6700, 6706, 9090, 10000, 18000 | 확인 불가 |
-| WhitehouseFE | 아니오 | 확인 불가 | 정지 | 1024, 1280, 2026, 3000 | 확인 불가 |
+| WhitehouseBE | 예 | PostgreSQL | 실행 중 | 5432, 6701, 7084 | whitehousebe-api-1, whitehousebe-db-1 |
+| WhiteHouseBELJH | 예 | PostgreSQL | 실행 중 | 5432, 6700, 6706, 9090, 10000, 18000 | 확인 불가 |
+| WhitehouseFE | 아니오 | 확인 불가 | 실행 중 | 1024, 1280, 2026, 3000 | whitehousefe-web |
 | xai-credit-scoring_sky | 예 | PostgreSQL, SQLite | 실행 중 | 1000, 2000, 5000, 5432, 8000, 8501, 10150, 15000 | 확인 불가 |
 
 ## 점검 메모
