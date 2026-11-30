@@ -1,6 +1,6 @@
 # 데이터베이스 상태
 
-- 스캔 시각: 2026-11-30 19:30:27 KST
+- 스캔 시각: 2026-11-30 20:00:33 KST
 
 | 프로젝트 | DB 사용 여부 | 추정 DB | 실행 상태 | 관련 포트 | 관련 컨테이너 |
 | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | ChatSilverBridgeTest | 아니오 | 확인 불가 | 실행 중 | 8010 | chatsilverbridgetest-web-1 |
 | docs | 아니오 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 |
 | project-check | 예 | MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle | 실행 중 | 1000, 1024, 1234, 1280, 1400, 1433, 1500, 1521, 2026, 2700, 3306, 5432, 6379, 8080, 8456, 26214, 27017 | 확인 불가 |
+| RaceRL | 아니오 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 |
 | RemotionVideo | 아니오 | 확인 불가 | 정지 | 1500, 44100 | 확인 불가 |
 | SilverBridgeAi | 아니오 | 확인 불가 | 실행 중 | 1000, 1234, 1280, 1500, 2026, 2700, 8080, 8456 | silverbridge-ai-server |
 | SilverBridgeAiServer | 예 | PostgreSQL, SQLite | 실행 중 | 1000, 1800, 2000, 3599, 3600, 5428, 5432, 6012, 6015, 6017, 6019, 14892, 40000, 50000 | silverbridge-ai-server |
@@ -46,6 +47,7 @@
 - docs: DB 사용 흔적 없음
 - project-check: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle 사용 추정
   - 근거: requirements.txt 확인, package.json 확인, .env 키 8개 확인, 추정 DB: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle
+- RaceRL: DB 사용 흔적 없음
 - RemotionVideo: DB 사용 흔적 없음
   - 근거: package.json 확인
 - SilverBridgeAi: DB 사용 흔적 없음
