@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-11-30T07:29:48.276Z",
-  "generatedAtKst": "2026-11-30 16:29:48 KST",
+  "generatedAt": "2026-11-30T07:59:54.050Z",
+  "generatedAtKst": "2026-11-30 16:59:54 KST",
   "summary": {
     "total": 24,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9744
+          "count": 9745
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 9812
+      "count": 9813
     },
     {
       "name": "skarndaudwls1",
@@ -926,19 +926,19 @@
           {
             "name": "chatsilverbridge-api-1",
             "image": "chatsilverbridge-api:latest",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": "127.0.0.1:6012->6012/tcp"
           },
           {
             "name": "chatsilverbridge-mysql-1",
             "image": "mysql:8.0",
-            "status": "Up 5 hours (healthy)",
+            "status": "Up 6 hours (healthy)",
             "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
           },
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1324,7 +1324,7 @@
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1492,7 +1492,7 @@
         }
       ],
       "structure": {
-        "fileCount": 21,
+        "fileCount": 23,
         "dirCount": 3,
         "mainFolders": [
           "contest",
@@ -1528,6 +1528,14 @@
       },
       "recentFiles": [
         {
+          "path": "dev-server/domains.csv",
+          "modifiedAt": "2026-11-30T07:50:24.183Z"
+        },
+        {
+          "path": "dev-server/ports.csv",
+          "modifiedAt": "2026-11-30T07:50:24.183Z"
+        },
+        {
           "path": "[컴퓨터소프트웨어공학과]구독형 소프트웨어 활용 결과보고서_양식_남궁명진.hwpx",
           "modifiedAt": "2026-11-13T04:17:35.853Z"
         },
@@ -1550,14 +1558,6 @@
         {
           "path": "dev-server/nginx/api.dmu.gosky.kr",
           "modifiedAt": "2026-10-20T04:52:51.544Z"
-        },
-        {
-          "path": "dev-server/nginx/conf.d-dmu-upstreams.conf",
-          "modifiedAt": "2026-10-20T04:52:51.544Z"
-        },
-        {
-          "path": "dev-server/env-vars.md",
-          "modifiedAt": "2026-10-15T09:02:53.900Z"
         }
       ],
       "summary": [
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9607,
+        "commitCount": 9608,
         "authors": [
           {
-            "count": 9607,
+            "count": 9608,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "ef8f82ab45",
+          "hash": "dfe83d7d52",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-11-30T15:59:46+09:00",
+          "date": "2026-11-30T16:29:51+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9607개 커밋, 상위 계정: gosky(9607), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9608개 커밋, 상위 계정: gosky(9608), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9607",
-        "Git 상위 계정: gosky(9607)"
+        "Git 커밋 수: 9608",
+        "Git 상위 계정: gosky(9608)"
       ]
     },
     {
@@ -2142,7 +2142,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": ""
           }
         ],
@@ -2387,7 +2387,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": ""
           }
         ],
@@ -3379,7 +3379,7 @@
           {
             "name": "silverbridgereservation-reservation-api-1",
             "image": "silverbridgereservation-reservation-api",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": "127.0.0.1:6015->6015/tcp"
           }
         ],
@@ -4435,13 +4435,13 @@
           {
             "name": "whitehousebe-api-1",
             "image": "whitehousebe-api",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
           },
           {
             "name": "whitehousebe-db-1",
             "image": "postgres:16",
-            "status": "Up 5 hours (healthy)",
+            "status": "Up 6 hours (healthy)",
             "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
           }
         ],
@@ -4888,7 +4888,7 @@
           {
             "name": "whitehousefe-web",
             "image": "whitehousefe-web",
-            "status": "Up 5 hours",
+            "status": "Up 6 hours",
             "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
           }
         ],
