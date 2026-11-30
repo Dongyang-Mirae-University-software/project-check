@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-11-30T00:28:31.134Z",
-  "generatedAtKst": "2026-11-30 09:28:31 KST",
+  "generatedAt": "2026-11-30T00:58:37.556Z",
+  "generatedAtKst": "2026-11-30 09:58:37 KST",
   "summary": {
     "total": 24,
     "frontend": 4,
@@ -10,8 +10,8 @@
     "ai": 6,
     "db": 10,
     "gitRepos": 16,
-    "running": 17,
-    "stopped": 7
+    "running": 9,
+    "stopped": 15
   },
   "gitAuthors": [
     {
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9730
+          "count": 9731
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 9798
+      "count": 9799
     },
     {
       "name": "skarndaudwls1",
@@ -919,39 +919,17 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "chatsilverbridge-api-1",
-            "image": "chatsilverbridge-api:latest",
-            "status": "Up 5 weeks",
-            "ports": "127.0.0.1:6012->6012/tcp"
-          },
-          {
-            "name": "chatsilverbridge-mysql-1",
-            "image": "mysql:8.0",
-            "status": "Up 5 weeks (healthy)",
-            "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
-          },
-          {
-            "name": "chatsilverbridgetest-web-1",
-            "image": "chatsilverbridgetest-web",
-            "status": "Up 8 weeks",
-            "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
-          }
-        ],
+        "docker": [],
         "ports": [],
         "allCandidatePorts": [
           8010,
           8090
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 3개",
-          "포트 확인 불가"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -1012,7 +990,7 @@
         "분류: AI 서버",
         "기술 추정: FastAPI, Uvicorn, Pydantic, PyTorch, Transformers, Python, fastapi, Frontend, Backend, AI",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 2",
         "Git 상위 계정: gosky(2)"
       ]
@@ -1133,11 +1111,7 @@
         "pm2": [],
         "docker": [],
         "ports": [
-          3306,
-          3307,
-          6012,
-          6015,
-          6516
+          3306
         ],
         "allCandidatePorts": [
           3306,
@@ -1150,7 +1124,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 3306, 3307, 6012, 6015, 6516"
+          "포트 3306"
         ]
       },
       "git": {
@@ -1317,26 +1291,16 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "chatsilverbridgetest-web-1",
-            "image": "chatsilverbridgetest-web",
-            "status": "Up 8 weeks",
-            "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
-          }
-        ],
+        "docker": [],
         "ports": [],
         "allCandidatePorts": [
           8010
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 1개",
-          "포트 확인 불가"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -1397,7 +1361,7 @@
         "분류: 프론트엔드",
         "기술 추정: Next.js, React, Frontend",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 1",
         "Git 상위 계정: gosky(1)"
       ]
@@ -1728,10 +1692,7 @@
         ],
         "docker": [],
         "ports": [
-          1433,
-          3306,
-          5432,
-          6379
+          3306
         ],
         "allCandidatePorts": [
           1000,
@@ -1756,28 +1717,28 @@
           "실행 중",
           "PM2 1개",
           "Docker 없음",
-          "포트 1433, 3306, 5432, 6379"
+          "포트 3306"
         ]
       },
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9593,
+        "commitCount": 9594,
         "authors": [
           {
-            "count": 9593,
+            "count": 9594,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "0999ab5799",
+          "hash": "2faa28682d",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-11-30T08:58:29+09:00",
+          "date": "2026-11-30T09:28:35+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9593개 커밋, 상위 계정: gosky(9593), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9594개 커밋, 상위 계정: gosky(9594), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1779,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9593",
-        "Git 상위 계정: gosky(9593)"
+        "Git 커밋 수: 9594",
+        "Git 상위 계정: gosky(9594)"
       ]
     },
     {
@@ -2135,17 +2096,10 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "silverbridge-ai-server",
-            "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 45 hours",
-            "ports": ""
-          }
-        ],
+        "docker": [],
         "ports": [],
         "allCandidatePorts": [
           1000,
@@ -2158,10 +2112,7 @@
           8456
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 1개",
-          "포트 확인 불가"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -2222,7 +2173,7 @@
         "분류: AI 서버",
         "기술 추정: Python, fastapi, Backend, AI",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 686",
         "Git 상위 계정: Jaehe-he(700)"
       ]
@@ -2383,20 +2334,9 @@
         "status": "실행 중",
         "running": true,
         "pm2": [],
-        "docker": [
-          {
-            "name": "silverbridge-ai-server",
-            "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 45 hours",
-            "ports": ""
-          }
-        ],
+        "docker": [],
         "ports": [
-          5432,
-          6012,
-          6015,
-          6017,
-          6019
+          6017
         ],
         "allCandidatePorts": [
           1000,
@@ -2418,8 +2358,8 @@
         "summary": [
           "실행 중",
           "PM2 없음",
-          "Docker 1개",
-          "포트 5432, 6012, 6015, 6017, 6019"
+          "Docker 없음",
+          "포트 6017"
         ]
       },
       "git": {
@@ -2650,22 +2590,11 @@
         "summary": "PostgreSQL, Redis 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          5432,
-          6011,
-          6013,
-          6014,
-          6015,
-          6379,
-          6510,
-          6511,
-          6513,
-          6514
-        ],
+        "ports": [],
         "allCandidatePorts": [
           1024,
           1536,
@@ -2690,10 +2619,7 @@
           60480
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 5432, 6011, 6013, 6014, 6015, 6379, 6510, 6511, 6513, 6514"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -2774,7 +2700,7 @@
         "분류: 백엔드",
         "기술 추정: Java, Spring, Frontend, Backend",
         "DB 사용 추정: PostgreSQL, Redis",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 1980",
         "Git 상위 계정: skarndaudwls1(1598), skarndaudwls1(65), gosky(4)"
       ]
@@ -2921,10 +2847,6 @@
         "pm2": [],
         "docker": [],
         "ports": [
-          6000,
-          6010,
-          6015,
-          6510,
           8000
         ],
         "allCandidatePorts": [
@@ -2946,7 +2868,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 6000, 6010, 6015, 6510, 8000"
+          "포트 8000"
         ]
       },
       "git": {
@@ -3376,18 +3298,9 @@
         "status": "실행 중",
         "running": true,
         "pm2": [],
-        "docker": [
-          {
-            "name": "silverbridgereservation-reservation-api-1",
-            "image": "silverbridgereservation-reservation-api",
-            "status": "Up 4 weeks",
-            "ports": "127.0.0.1:6015->6015/tcp"
-          }
-        ],
+        "docker": [],
         "ports": [
-          6015,
-          6017,
-          6018
+          6017
         ],
         "allCandidatePorts": [
           2026,
@@ -3399,8 +3312,8 @@
         "summary": [
           "실행 중",
           "PM2 없음",
-          "Docker 1개",
-          "포트 6015, 6017, 6018"
+          "Docker 없음",
+          "포트 6017"
         ]
       },
       "git": {
@@ -3625,8 +3538,6 @@
         ],
         "docker": [],
         "ports": [
-          5432,
-          6379,
           8000
         ],
         "allCandidatePorts": [
@@ -3641,7 +3552,7 @@
           "실행 중",
           "PM2 1개",
           "Docker 없음",
-          "포트 5432, 6379, 8000"
+          "포트 8000"
         ]
       },
       "git": {
@@ -3844,8 +3755,7 @@
         "pm2": [],
         "docker": [],
         "ports": [
-          3306,
-          6379
+          3306
         ],
         "allCandidatePorts": [
           3306,
@@ -3858,7 +3768,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 3306, 6379"
+          "포트 3306"
         ]
       },
       "git": {
@@ -4041,22 +3951,17 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          6018
-        ],
+        "ports": [],
         "allCandidatePorts": [
           1012,
           6018
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 6018"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -4122,7 +4027,7 @@
         "분류: 프론트엔드",
         "기술 추정: Node.js, React, Vite, Frontend",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 27",
         "Git 상위 계정: gosky(24), gosky(3)"
       ]
@@ -4429,37 +4334,18 @@
         "summary": "PostgreSQL 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "whitehousebe-api-1",
-            "image": "whitehousebe-api",
-            "status": "Up 8 weeks",
-            "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
-          },
-          {
-            "name": "whitehousebe-db-1",
-            "image": "postgres:16",
-            "status": "Up 8 weeks (healthy)",
-            "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
-          }
-        ],
-        "ports": [
-          5432,
-          6701
-        ],
+        "docker": [],
+        "ports": [],
         "allCandidatePorts": [
           5432,
           6701,
           7084
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 2개",
-          "포트 5432, 6701"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -4525,7 +4411,7 @@
         "분류: 백엔드",
         "기술 추정: Java, Spring, Frontend, Backend",
         "DB 사용 추정: PostgreSQL",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 49",
         "Git 상위 계정: YUNA0222(41), YUNA0222(8)"
       ]
@@ -4663,14 +4549,11 @@
         "summary": "PostgreSQL 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          5432,
-          6700
-        ],
+        "ports": [],
         "allCandidatePorts": [
           5432,
           6700,
@@ -4680,10 +4563,7 @@
           18000
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 5432, 6700"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -4744,7 +4624,7 @@
         "분류: 백엔드",
         "기술 추정: Java, Spring, Backend",
         "DB 사용 추정: PostgreSQL",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 15",
         "Git 상위 계정: Jaehe-he(15)"
       ]
@@ -4882,17 +4762,10 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "whitehousefe-web",
-            "image": "whitehousefe-web",
-            "status": "Up 8 weeks",
-            "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
-          }
-        ],
+        "docker": [],
         "ports": [],
         "allCandidatePorts": [
           1024,
@@ -4901,10 +4774,7 @@
           3000
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 1개",
-          "포트 확인 불가"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -4970,7 +4840,7 @@
         "분류: 프론트엔드",
         "기술 추정: React, Next.js, Node.js, Frontend",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 138",
         "Git 상위 계정: skarndaudwls1(63), skarndaudwls1(24)"
       ]
@@ -5109,7 +4979,6 @@
         "pm2": [],
         "docker": [],
         "ports": [
-          5432,
           8000,
           8501
         ],
@@ -5127,7 +4996,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 5432, 8000, 8501"
+          "포트 8000, 8501"
         ]
       },
       "git": {
