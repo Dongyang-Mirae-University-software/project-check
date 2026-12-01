@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/TestSilverBridge`
 - 분류: 기타
-- 점검 시각: 2026-12-01 23:36:09 KST
+- 점검 시각: 2026-12-02 24:06:15 KST
 
 ## 추정 기술 스택
 
