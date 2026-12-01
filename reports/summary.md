@@ -6,16 +6,16 @@
 - AI 서버 프로젝트 개수: 6
 - DB 사용 프로젝트 개수: 10
 - Git 저장소 프로젝트 개수: 16
-- 실행 중인 서비스 개수: 17
-- 꺼져 있는 서비스 개수: 8
-- 마지막 스캔 시간: 2026-12-01 16:34:41 KST
+- 실행 중인 서비스 개수: 16
+- 꺼져 있는 서비스 개수: 9
+- 마지막 스캔 시간: 2026-12-01 17:04:47 KST
 
 ## 계정별 커밋 수
 
 | 계정 | 이메일별 커밋 수 | 합산 커밋 수 |
 | --- | --- | ---: |
-| gosky | lovesky00317@gmail.com (9792); gosky@gosky.kr (51); gosky.dev@gmail.com (17) | 9860 |
-| skarndaudwls1 | skarndaudwls@gmail.com (2615); skarndaudwls1@gmail.com (89) | 2704 |
+| gosky | lovesky00317@gmail.com (9793); gosky@gosky.kr (51); gosky.dev@gmail.com (17) | 9861 |
+| skarndaudwls1 | skarndaudwls@gmail.com (2618); skarndaudwls1@gmail.com (89) | 2707 |
 | YUNA0222 | gold8077@gmail.com (1441); 89885846+yuna0222@users.noreply.github.com (18) | 1459 |
 | Jaehe-he | hywuljh1@naver.com (757) | 757 |
 | yuna0222 | gold8077@gmail.com (656) | 656 |
@@ -35,7 +35,7 @@
 - project-check | 백엔드 | 실행 중 | DB 사용
 - RaceRL | 기타 | 확인 불가 | DB 미사용
 - RemotionVideo | 백엔드 | 정지 | DB 미사용
-- SilverBridgeAi | AI 서버 | 실행 중 | DB 미사용
+- SilverBridgeAi | AI 서버 | 정지 | DB 미사용
 - SilverBridgeAiServer | AI 서버 | 실행 중 | DB 사용
 - SilverBridgeBe | 백엔드 | 실행 중 | DB 사용
 - SilverBridgeFe | 프론트엔드 | 실행 중 | DB 미사용
