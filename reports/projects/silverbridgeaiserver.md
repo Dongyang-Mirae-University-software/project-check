@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeAiServer`
 - 분류: AI 서버
-- 점검 시각: 2026-12-01 15:04:25 KST
+- 점검 시각: 2026-12-01 15:34:31 KST
 
 ## 추정 기술 스택
 
@@ -79,6 +79,7 @@
 
 ## 최근 수정 파일
 
+- data/companion_review.db-shm (2026-12-01 15:17:47 KST)
 - app/services/chat_keywords.py (2026-12-01 24:48:22 KST)
 - app/services/companion/review_store.py (2026-12-01 24:48:22 KST)
 - app/services/companion/rewrite_counts.py (2026-12-01 24:48:22 KST)
@@ -86,7 +87,6 @@
 - tests/test_chat_overdose_boundary.py (2026-12-01 24:48:22 KST)
 - tests/test_chat_overdose_variants.py (2026-12-01 24:48:22 KST)
 - tests/test_companion_rewrite_counts.py (2026-12-01 24:48:22 KST)
-- tests/test_review_store.py (2026-12-01 24:48:22 KST)
 
 ## 점검 결과 요약
 

@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-01T06:04:23.232Z",
-  "generatedAtKst": "2026-12-01 15:04:23 KST",
+  "generatedAt": "2026-12-01T06:34:29.079Z",
+  "generatedAtKst": "2026-12-01 15:34:29 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9789
+          "count": 9790
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,21 +30,21 @@
           "count": 17
         }
       ],
-      "count": 9857
+      "count": 9858
     },
     {
       "name": "skarndaudwls1",
       "emails": [
         {
           "email": "skarndaudwls@gmail.com",
-          "count": 2601
+          "count": 2609
         },
         {
           "email": "skarndaudwls1@gmail.com",
           "count": 89
         }
       ],
-      "count": 2690
+      "count": 2698
     },
     {
       "name": "YUNA0222",
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9652,
+        "commitCount": 9653,
         "authors": [
           {
-            "count": 9652,
+            "count": 9653,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "8be8e131ae",
+          "hash": "5ca0602b2f",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-01T14:34:21+09:00",
+          "date": "2026-12-01T15:04:27+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9652개 커밋, 상위 계정: gosky(9652), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9653개 커밋, 상위 계정: gosky(9653), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9652",
-        "Git 상위 계정: gosky(9652)"
+        "Git 커밋 수: 9653",
+        "Git 상위 계정: gosky(9653)"
       ]
     },
     {
@@ -2277,7 +2277,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 14 hours",
+            "status": "Up 15 hours",
             "ports": ""
           }
         ],
@@ -2522,7 +2522,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 14 hours",
+            "status": "Up 15 hours",
             "ports": ""
           }
         ],
@@ -2601,6 +2601,10 @@
       },
       "recentFiles": [
         {
+          "path": "data/companion_review.db-shm",
+          "modifiedAt": "2026-12-01T06:17:47.764Z"
+        },
+        {
           "path": "app/services/chat_keywords.py",
           "modifiedAt": "2026-11-30T15:48:22.054Z"
         },
@@ -2626,10 +2630,6 @@
         },
         {
           "path": "tests/test_companion_rewrite_counts.py",
-          "modifiedAt": "2026-11-30T15:48:22.054Z"
-        },
-        {
-          "path": "tests/test_review_store.py",
           "modifiedAt": "2026-11-30T15:48:22.054Z"
         }
       ],
@@ -2735,7 +2735,7 @@
         }
       ],
       "structure": {
-        "fileCount": 429,
+        "fileCount": 431,
         "dirCount": 35,
         "mainFolders": [
           "db",
@@ -2831,10 +2831,10 @@
       "git": {
         "isRepo": true,
         "branch": "dev",
-        "commitCount": 1993,
+        "commitCount": 1999,
         "authors": [
           {
-            "count": 1610,
+            "count": 1614,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2860,45 +2860,45 @@
           }
         ],
         "latestCommit": {
-          "hash": "d5f0173c",
-          "author": "namgung",
+          "hash": "a0adbd6e",
+          "author": "skarndaudwls1",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-01T01:07:55+09:00",
-          "subject": "Merge pull request #530 from Dongyang-Mirae-University-software/test/audit-d-followup-tests-docs"
+          "date": "2026-12-01T15:25:04+09:00",
+          "subject": "docs: 전체 점검 D FE 작은 묶음 조치 결과 기록 (FE #374)"
         },
-        "summary": "총 1993개 커밋, 상위 계정: skarndaudwls1(1610), skarndaudwls1(65), gosky(4), 최근: Merge pull request #530 from Dongyang-Mirae-University-software/test/audit-d-followup-tests-docs"
+        "summary": "총 1999개 커밋, 상위 계정: skarndaudwls1(1614), skarndaudwls1(65), gosky(4), 최근: docs: 전체 점검 D FE 작은 묶음 조치 결과 기록 (FE #374)"
       },
       "recentFiles": [
         {
+          "path": "docs/(2026-11-27) audit-companion-review-db-wal.md",
+          "modifiedAt": "2026-12-01T06:25:56.733Z"
+        },
+        {
+          "path": "docs/(2026-11-28) audit-full-2026-11-end.md",
+          "modifiedAt": "2026-12-01T06:25:56.733Z"
+        },
+        {
+          "path": "docs/(2026-12-01) audit-companion-write-failure-status.md",
+          "modifiedAt": "2026-12-01T06:25:56.733Z"
+        },
+        {
+          "path": "docs/(2026-12-01) fix-fe-audit-d-small-bundle.md",
+          "modifiedAt": "2026-12-01T06:25:56.733Z"
+        },
+        {
           "path": "docs/audit-index.md",
-          "modifiedAt": "2026-11-30T16:08:19.427Z"
+          "modifiedAt": "2026-12-01T06:25:56.733Z"
         },
         {
           "path": "docs/progress.md",
-          "modifiedAt": "2026-11-30T16:08:19.427Z"
+          "modifiedAt": "2026-12-01T06:25:56.733Z"
         },
         {
           "path": "src/main/resources/application.yaml",
           "modifiedAt": "2026-11-30T16:08:19.427Z"
         },
         {
-          "path": "docs/(2026-11-28) audit-full-2026-11-end.md",
-          "modifiedAt": "2026-11-30T16:08:19.423Z"
-        },
-        {
           "path": "docs/(2026-11-28) infra-gosky-memory.md",
-          "modifiedAt": "2026-11-30T16:08:19.423Z"
-        },
-        {
-          "path": "docs/(2026-11-29) audit-ai-overdose-emergency.md",
-          "modifiedAt": "2026-11-30T16:08:19.423Z"
-        },
-        {
-          "path": "docs/(2026-11-30) audit-ai-overdose-emergency-recheck.md",
-          "modifiedAt": "2026-11-30T16:08:19.423Z"
-        },
-        {
-          "path": "docs/(2026-12-01) fix-audit-d-tests-docs.md",
           "modifiedAt": "2026-11-30T16:08:19.423Z"
         }
       ],
@@ -2907,8 +2907,8 @@
         "기술 추정: Java, Spring, Frontend, Backend",
         "DB 사용 추정: PostgreSQL, Redis",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 1993",
-        "Git 상위 계정: skarndaudwls1(1610), skarndaudwls1(65), gosky(4)"
+        "Git 커밋 수: 1999",
+        "Git 상위 계정: skarndaudwls1(1614), skarndaudwls1(65), gosky(4)"
       ]
     },
     {
@@ -3084,7 +3084,7 @@
       "git": {
         "isRepo": true,
         "branch": "develop",
-        "commitCount": 2222,
+        "commitCount": 2227,
         "authors": [
           {
             "count": 1400,
@@ -3097,7 +3097,7 @@
             "email": "gold8077@gmail.com"
           },
           {
-            "count": 396,
+            "count": 400,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -3123,46 +3123,46 @@
           }
         ],
         "latestCommit": {
-          "hash": "319e5856",
+          "hash": "0342ee36",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-11-27T16:08:45+09:00",
-          "subject": "Merge pull request #373 from Dongyang-Mirae-University-software/fix/connection-step2-blocked-next"
+          "date": "2026-12-01T15:23:09+09:00",
+          "subject": "Merge pull request #374 from Dongyang-Mirae-University-software/fix/audit-d-small-bundle"
         },
-        "summary": "총 2222개 커밋, 상위 계정: YUNA0222(1400), yuna0222(656), skarndaudwls1(396), 최근: Merge pull request #373 from Dongyang-Mirae-University-software/fix/connection-step2-blocked-next"
+        "summary": "총 2227개 커밋, 상위 계정: YUNA0222(1400), yuna0222(656), skarndaudwls1(400), 최근: Merge pull request #374 from Dongyang-Mirae-University-software/fix/audit-d-small-bundle"
       },
       "recentFiles": [
         {
-          "path": "core.31",
-          "modifiedAt": "2026-11-30T00:58:44.058Z"
+          "path": "src/constants/dashboard.test.ts",
+          "modifiedAt": "2026-12-01T06:23:26.339Z"
         },
         {
-          "path": "src/app/(guardian)/guardian/wards/_components/GuardianConnectionRequestForm.tsx",
-          "modifiedAt": "2026-11-27T07:09:05.194Z"
+          "path": "src/constants/dashboard.ts",
+          "modifiedAt": "2026-12-01T06:23:26.339Z"
         },
         {
-          "path": "src/app/(guardian)/guardian/wards/_components/GuardianFamily.browser.test.tsx",
-          "modifiedAt": "2026-11-27T07:09:05.194Z"
+          "path": "src/hooks/useTimer.browser.test.tsx",
+          "modifiedAt": "2026-12-01T06:23:26.339Z"
         },
         {
-          "path": "src/components/layout/dashboard/Sidebar.module.css",
-          "modifiedAt": "2026-11-27T05:34:28.462Z"
+          "path": "src/hooks/useTimer.ts",
+          "modifiedAt": "2026-12-01T06:23:26.339Z"
         },
         {
-          "path": "src/components/SilverBridgeLogo.module.css",
-          "modifiedAt": "2026-11-27T05:34:28.462Z"
+          "path": "src/lib/push/pushSwLogic.test.ts",
+          "modifiedAt": "2026-12-01T06:23:26.339Z"
         },
         {
-          "path": "src/components/chatbot/ChatHistoryDialog.tsx",
-          "modifiedAt": "2026-11-27T00:44:38.769Z"
+          "path": "public/push-sw-logic.js",
+          "modifiedAt": "2026-12-01T06:23:26.335Z"
         },
         {
-          "path": "docs/(2026-11-26) audit-fe-1126-changes.md",
-          "modifiedAt": "2026-11-27T00:37:28.349Z"
+          "path": "src/app/(admin)/admin/_components/AdminAiStatsContent.browser.test.tsx",
+          "modifiedAt": "2026-12-01T06:23:26.335Z"
         },
         {
-          "path": "src/app/(guardian)/guardian/_components/GuardianDashboardContent.module.css",
-          "modifiedAt": "2026-11-27T00:37:28.349Z"
+          "path": "src/app/(admin)/admin/_components/AdminAiStatsContent.tsx",
+          "modifiedAt": "2026-12-01T06:23:26.335Z"
         }
       ],
       "summary": [
@@ -3170,8 +3170,8 @@
         "기술 추정: Node.js, React, Next.js, Vite, Frontend",
         "DB 사용 흔적 없음",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 2222",
-        "Git 상위 계정: YUNA0222(1400), yuna0222(656), skarndaudwls1(396)"
+        "Git 커밋 수: 2227",
+        "Git 상위 계정: YUNA0222(1400), yuna0222(656), skarndaudwls1(400)"
       ]
     },
     {
