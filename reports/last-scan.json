@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-02T00:08:00.343Z",
-  "generatedAtKst": "2026-12-02 09:08:00 KST",
+  "generatedAt": "2026-12-02T00:38:06.399Z",
+  "generatedAtKst": "2026-12-02 09:38:06 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9825
+          "count": 9826
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,21 +30,21 @@
           "count": 17
         }
       ],
-      "count": 9893
+      "count": 9894
     },
     {
       "name": "skarndaudwls1",
       "emails": [
         {
           "email": "skarndaudwls@gmail.com",
-          "count": 2621
+          "count": 2623
         },
         {
           "email": "skarndaudwls1@gmail.com",
           "count": 89
         }
       ],
-      "count": 2710
+      "count": 2712
     },
     {
       "name": "YUNA0222",
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9688,
+        "commitCount": 9689,
         "authors": [
           {
-            "count": 9688,
+            "count": 9689,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "fb2a9125bd",
+          "hash": "97c7f03995",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-02T08:37:58+09:00",
+          "date": "2026-12-02T09:08:04+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9688개 커밋, 상위 계정: gosky(9688), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9689개 커밋, 상위 계정: gosky(9689), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9688",
-        "Git 상위 계정: gosky(9688)"
+        "Git 커밋 수: 9689",
+        "Git 상위 계정: gosky(9689)"
       ]
     },
     {
@@ -2277,7 +2277,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 16 hours",
+            "status": "Up 21 minutes",
             "ports": ""
           }
         ],
@@ -2375,9 +2375,7 @@
         "PostgreSQL",
         "PyTorch",
         "Transformers",
-        "Node.js",
         "fastapi",
-        "express",
         "Frontend",
         "Backend",
         "AI"
@@ -2465,7 +2463,7 @@
         }
       ],
       "structure": {
-        "fileCount": 2372,
+        "fileCount": 2373,
         "dirCount": 108,
         "mainFolders": [
           "app",
@@ -2522,7 +2520,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 16 hours",
+            "status": "Up 21 minutes",
             "ports": ""
           }
         ],
@@ -2554,10 +2552,10 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 950,
+        "commitCount": 953,
         "authors": [
           {
-            "count": 468,
+            "count": 470,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2588,15 +2586,27 @@
           }
         ],
         "latestCommit": {
-          "hash": "76ed38c",
+          "hash": "80380d2",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-01T17:33:35+09:00",
-          "subject": "Merge pull request #375 from Dongyang-Mirae-University-software/fix/medical-chat-stroke-boundary"
+          "date": "2026-12-02T09:14:57+09:00",
+          "subject": "Merge pull request #376 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-headline"
         },
-        "summary": "총 950개 커밋, 상위 계정: skarndaudwls1(468), gosky(37), Jaehe-he(34), 최근: Merge pull request #375 from Dongyang-Mirae-University-software/fix/medical-chat-stroke-boundary"
+        "summary": "총 953개 커밋, 상위 계정: skarndaudwls1(470), gosky(37), Jaehe-he(34), 최근: Merge pull request #376 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-headline"
       },
       "recentFiles": [
+        {
+          "path": "tests/test_chat_answer_quality.py",
+          "modifiedAt": "2026-12-02T00:15:43.851Z"
+        },
+        {
+          "path": "tests/test_chat_drug_alcohol_headline.py",
+          "modifiedAt": "2026-12-02T00:15:43.851Z"
+        },
+        {
+          "path": "app/services/medical_llm_service.py",
+          "modifiedAt": "2026-12-02T00:15:43.847Z"
+        },
         {
           "path": "data/companion_review.db-wal",
           "modifiedAt": "2026-12-01T09:15:14.337Z"
@@ -2616,27 +2626,15 @@
         {
           "path": "docs/eval-results/2026-11-20-companion-quality-merge.md",
           "modifiedAt": "2026-12-01T08:21:26.621Z"
-        },
-        {
-          "path": "tests/test_companion_reply_tense_fix.py",
-          "modifiedAt": "2026-12-01T08:21:26.621Z"
-        },
-        {
-          "path": "tests/test_review_store.py",
-          "modifiedAt": "2026-12-01T08:21:26.621Z"
-        },
-        {
-          "path": "app/routers/companion_router.py",
-          "modifiedAt": "2026-12-01T08:21:26.617Z"
         }
       ],
       "summary": [
         "분류: AI 서버",
-        "기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, Node.js, fastapi, express, Frontend, Backend, AI",
+        "기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, fastapi, Frontend, Backend, AI",
         "DB 사용 추정: PostgreSQL, SQLite",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 950",
-        "Git 상위 계정: skarndaudwls1(468), gosky(37), Jaehe-he(34)"
+        "Git 커밋 수: 953",
+        "Git 상위 계정: skarndaudwls1(470), gosky(37), Jaehe-he(34)"
       ]
     },
     {
