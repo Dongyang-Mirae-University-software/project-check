@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-02T00:38:06.399Z",
-  "generatedAtKst": "2026-12-02 09:38:06 KST",
+  "generatedAt": "2026-12-02T01:08:14.783Z",
+  "generatedAtKst": "2026-12-02 10:08:14 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9826
+          "count": 9827
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,21 +30,21 @@
           "count": 17
         }
       ],
-      "count": 9894
+      "count": 9895
     },
     {
       "name": "skarndaudwls1",
       "emails": [
         {
           "email": "skarndaudwls@gmail.com",
-          "count": 2623
+          "count": 2645
         },
         {
           "email": "skarndaudwls1@gmail.com",
           "count": 89
         }
       ],
-      "count": 2712
+      "count": 2734
     },
     {
       "name": "YUNA0222",
@@ -926,19 +926,19 @@
           {
             "name": "chatsilverbridge-api-1",
             "image": "chatsilverbridge-api:latest",
-            "status": "Up 46 hours",
+            "status": "Up 47 hours",
             "ports": "127.0.0.1:6012->6012/tcp"
           },
           {
             "name": "chatsilverbridge-mysql-1",
             "image": "mysql:8.0",
-            "status": "Up 46 hours (healthy)",
+            "status": "Up 47 hours (healthy)",
             "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
           },
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 46 hours",
+            "status": "Up 47 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1324,7 +1324,7 @@
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 46 hours",
+            "status": "Up 47 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9689,
+        "commitCount": 9690,
         "authors": [
           {
-            "count": 9689,
+            "count": 9690,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "97c7f03995",
+          "hash": "0d5615f07e",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-02T09:08:04+09:00",
+          "date": "2026-12-02T09:38:12+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9689개 커밋, 상위 계정: gosky(9689), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9690개 커밋, 상위 계정: gosky(9690), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9689",
-        "Git 상위 계정: gosky(9689)"
+        "Git 커밋 수: 9690",
+        "Git 상위 계정: gosky(9690)"
       ]
     },
     {
@@ -2275,9 +2275,15 @@
         "pm2": [],
         "docker": [
           {
+            "name": "nice_bhabha",
+            "image": "silverbridgeaiserver-ai-server",
+            "status": "Up 1 second",
+            "ports": ""
+          },
+          {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 21 minutes",
+            "status": "Up 17 minutes",
             "ports": ""
           }
         ],
@@ -2295,7 +2301,7 @@
         "summary": [
           "실행 중",
           "PM2 없음",
-          "Docker 1개",
+          "Docker 2개",
           "포트 확인 불가"
         ]
       },
@@ -2463,7 +2469,7 @@
         }
       ],
       "structure": {
-        "fileCount": 2373,
+        "fileCount": 2374,
         "dirCount": 108,
         "mainFolders": [
           "app",
@@ -2518,9 +2524,15 @@
         "pm2": [],
         "docker": [
           {
+            "name": "nice_bhabha",
+            "image": "silverbridgeaiserver-ai-server",
+            "status": "Up 1 second",
+            "ports": ""
+          },
+          {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 21 minutes",
+            "status": "Up 17 minutes",
             "ports": ""
           }
         ],
@@ -2545,17 +2557,17 @@
         "summary": [
           "실행 중",
           "PM2 없음",
-          "Docker 1개",
+          "Docker 2개",
           "포트 5432, 6012, 6017, 6019"
         ]
       },
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 953,
+        "commitCount": 956,
         "authors": [
           {
-            "count": 470,
+            "count": 473,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2586,15 +2598,23 @@
           }
         ],
         "latestCommit": {
-          "hash": "80380d2",
+          "hash": "c611a48",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-02T09:14:57+09:00",
-          "subject": "Merge pull request #376 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-headline"
+          "date": "2026-12-02T09:47:14+09:00",
+          "subject": "Merge pull request #377 from Dongyang-Mirae-University-software/fix/companion-negative-mood-reply"
         },
-        "summary": "총 953개 커밋, 상위 계정: skarndaudwls1(470), gosky(37), Jaehe-he(34), 최근: Merge pull request #376 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-headline"
+        "summary": "총 956개 커밋, 상위 계정: skarndaudwls1(473), gosky(37), Jaehe-he(34), 최근: Merge pull request #377 from Dongyang-Mirae-University-software/fix/companion-negative-mood-reply"
       },
       "recentFiles": [
+        {
+          "path": "tests/test_companion_reply_negative_mood.py",
+          "modifiedAt": "2026-12-02T00:49:56.132Z"
+        },
+        {
+          "path": "app/services/companion/reply_service.py",
+          "modifiedAt": "2026-12-02T00:49:56.128Z"
+        },
         {
           "path": "tests/test_chat_answer_quality.py",
           "modifiedAt": "2026-12-02T00:15:43.851Z"
@@ -2618,14 +2638,6 @@
         {
           "path": "app/services/chat_keywords.py",
           "modifiedAt": "2026-12-01T08:34:23.003Z"
-        },
-        {
-          "path": "tests/test_medical_stroke_boundary.py",
-          "modifiedAt": "2026-12-01T08:34:23.003Z"
-        },
-        {
-          "path": "docs/eval-results/2026-11-20-companion-quality-merge.md",
-          "modifiedAt": "2026-12-01T08:21:26.621Z"
         }
       ],
       "summary": [
@@ -2633,8 +2645,8 @@
         "기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, fastapi, Frontend, Backend, AI",
         "DB 사용 추정: PostgreSQL, SQLite",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 953",
-        "Git 상위 계정: skarndaudwls1(470), gosky(37), Jaehe-he(34)"
+        "Git 커밋 수: 956",
+        "Git 상위 계정: skarndaudwls1(473), gosky(37), Jaehe-he(34)"
       ]
     },
     {
@@ -2730,7 +2742,7 @@
         }
       ],
       "structure": {
-        "fileCount": 431,
+        "fileCount": 441,
         "dirCount": 35,
         "mainFolders": [
           "db",
@@ -2789,7 +2801,6 @@
           6015,
           6379,
           6510,
-          6511,
           6513,
           6514
         ],
@@ -2820,16 +2831,16 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 5432, 6011, 6013, 6014, 6015, 6379, 6510, 6511, 6513, 6514"
+          "포트 5432, 6011, 6013, 6014, 6015, 6379, 6510, 6513, 6514"
         ]
       },
       "git": {
         "isRepo": true,
         "branch": "dev",
-        "commitCount": 1999,
+        "commitCount": 2019,
         "authors": [
           {
-            "count": 1614,
+            "count": 1633,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2855,46 +2866,46 @@
           }
         ],
         "latestCommit": {
-          "hash": "a0adbd6e",
-          "author": "skarndaudwls1",
+          "hash": "37baeba0",
+          "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-01T15:25:04+09:00",
-          "subject": "docs: 전체 점검 D FE 작은 묶음 조치 결과 기록 (FE #374)"
+          "date": "2026-12-02T10:04:04+09:00",
+          "subject": "Merge pull request #532 from Dongyang-Mirae-University-software/fix/scheduler-pool"
         },
-        "summary": "총 1999개 커밋, 상위 계정: skarndaudwls1(1614), skarndaudwls1(65), gosky(4), 최근: docs: 전체 점검 D FE 작은 묶음 조치 결과 기록 (FE #374)"
+        "summary": "총 2019개 커밋, 상위 계정: skarndaudwls1(1633), skarndaudwls1(65), gosky(4), 최근: Merge pull request #532 from Dongyang-Mirae-University-software/fix/scheduler-pool"
       },
       "recentFiles": [
         {
-          "path": "docs/(2026-11-27) audit-companion-review-db-wal.md",
-          "modifiedAt": "2026-12-01T06:25:56.733Z"
-        },
-        {
-          "path": "docs/(2026-11-28) audit-full-2026-11-end.md",
-          "modifiedAt": "2026-12-01T06:25:56.733Z"
-        },
-        {
-          "path": "docs/(2026-12-01) audit-companion-write-failure-status.md",
-          "modifiedAt": "2026-12-01T06:25:56.733Z"
-        },
-        {
-          "path": "docs/(2026-12-01) fix-fe-audit-d-small-bundle.md",
-          "modifiedAt": "2026-12-01T06:25:56.733Z"
-        },
-        {
-          "path": "docs/audit-index.md",
-          "modifiedAt": "2026-12-01T06:25:56.733Z"
+          "path": "src/main/resources/application.yaml",
+          "modifiedAt": "2026-12-02T01:07:23.844Z"
         },
         {
           "path": "docs/progress.md",
-          "modifiedAt": "2026-12-01T06:25:56.733Z"
+          "modifiedAt": "2026-12-02T01:07:23.840Z"
         },
         {
-          "path": "src/main/resources/application.yaml",
-          "modifiedAt": "2026-11-30T16:08:19.427Z"
+          "path": "docs/(2026-12-02) fix-ai-companion-reply-negative-mood.md",
+          "modifiedAt": "2026-12-02T01:07:23.836Z"
         },
         {
-          "path": "docs/(2026-11-28) infra-gosky-memory.md",
-          "modifiedAt": "2026-11-30T16:08:19.423Z"
+          "path": "docs/(2026-12-02) fix-scheduler-pool.md",
+          "modifiedAt": "2026-12-02T01:07:23.836Z"
+        },
+        {
+          "path": "docs/audit-index.md",
+          "modifiedAt": "2026-12-02T01:07:23.836Z"
+        },
+        {
+          "path": "docs/(2026-11-27) audit-companion-followup-rewrite-ops.md",
+          "modifiedAt": "2026-12-02T01:07:23.832Z"
+        },
+        {
+          "path": "docs/(2026-11-28) audit-full-2026-11-end.md",
+          "modifiedAt": "2026-12-02T01:07:23.832Z"
+        },
+        {
+          "path": "docs/(2026-12-01) audit-ai-medical-chat-stroke-palsy.md",
+          "modifiedAt": "2026-12-02T01:07:23.832Z"
         }
       ],
       "summary": [
@@ -2902,8 +2913,8 @@
         "기술 추정: Java, Spring, Frontend, Backend",
         "DB 사용 추정: PostgreSQL, Redis",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 1999",
-        "Git 상위 계정: skarndaudwls1(1614), skarndaudwls1(65), gosky(4)"
+        "Git 커밋 수: 2019",
+        "Git 상위 계정: skarndaudwls1(1633), skarndaudwls1(65), gosky(4)"
       ]
     },
     {
@@ -3507,7 +3518,7 @@
           {
             "name": "silverbridgereservation-reservation-api-1",
             "image": "silverbridgereservation-reservation-api",
-            "status": "Up 46 hours",
+            "status": "Up 47 hours",
             "ports": "127.0.0.1:6015->6015/tcp"
           }
         ],
@@ -4563,13 +4574,13 @@
           {
             "name": "whitehousebe-api-1",
             "image": "whitehousebe-api",
-            "status": "Up 46 hours",
+            "status": "Up 47 hours",
             "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
           },
           {
             "name": "whitehousebe-db-1",
             "image": "postgres:16",
-            "status": "Up 46 hours (healthy)",
+            "status": "Up 47 hours (healthy)",
             "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
           }
         ],
@@ -5016,7 +5027,7 @@
           {
             "name": "whitehousefe-web",
             "image": "whitehousefe-web",
-            "status": "Up 46 hours",
+            "status": "Up 47 hours",
             "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
           }
         ],
