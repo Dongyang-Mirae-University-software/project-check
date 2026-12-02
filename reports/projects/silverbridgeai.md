@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeAi`
 - 분류: AI 서버
-- 점검 시각: 2026-12-02 10:08:18 KST
+- 점검 시각: 2026-12-02 10:38:26 KST
 
 ## 추정 기술 스택
 
@@ -51,7 +51,7 @@
 
 - 상태: 실행 중
 - 관련 포트: 1000, 1234, 1280, 1500, 2026, 2700, 8080, 8456
-- 관련 Docker 컨테이너: nice_bhabha, silverbridge-ai-server
+- 관련 Docker 컨테이너: modest_cray, silverbridge-ai-server
 - 관련 PM2 프로세스: 확인 불가
 
 ## Git 커밋 현황
