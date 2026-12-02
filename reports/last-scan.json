@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-02T01:38:23.285Z",
-  "generatedAtKst": "2026-12-02 10:38:23 KST",
+  "generatedAt": "2026-12-02T02:08:31.746Z",
+  "generatedAtKst": "2026-12-02 11:08:31 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9828
+          "count": 9829
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,21 +30,21 @@
           "count": 17
         }
       ],
-      "count": 9896
+      "count": 9897
     },
     {
       "name": "skarndaudwls1",
       "emails": [
         {
           "email": "skarndaudwls@gmail.com",
-          "count": 2648
+          "count": 2653
         },
         {
           "email": "skarndaudwls1@gmail.com",
           "count": 89
         }
       ],
-      "count": 2737
+      "count": 2742
     },
     {
       "name": "YUNA0222",
@@ -1762,22 +1762,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9691,
+        "commitCount": 9692,
         "authors": [
           {
-            "count": 9691,
+            "count": 9692,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "a21f399aa7",
+          "hash": "4872720c85",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-02T10:08:21+09:00",
+          "date": "2026-12-02T10:38:29+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9691개 커밋, 상위 계정: gosky(9691), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9692개 커밋, 상위 계정: gosky(9692), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1818,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9691",
-        "Git 상위 계정: gosky(9691)"
+        "Git 커밋 수: 9692",
+        "Git 상위 계정: gosky(9692)"
       ]
     },
     {
@@ -2275,15 +2275,9 @@
         "pm2": [],
         "docker": [
           {
-            "name": "modest_cray",
-            "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 51 seconds",
-            "ports": ""
-          },
-          {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 47 minutes",
+            "status": "Up 10 minutes",
             "ports": ""
           }
         ],
@@ -2301,7 +2295,7 @@
         "summary": [
           "실행 중",
           "PM2 없음",
-          "Docker 2개",
+          "Docker 1개",
           "포트 확인 불가"
         ]
       },
@@ -2469,7 +2463,7 @@
         }
       ],
       "structure": {
-        "fileCount": 2374,
+        "fileCount": 2375,
         "dirCount": 108,
         "mainFolders": [
           "app",
@@ -2524,15 +2518,9 @@
         "pm2": [],
         "docker": [
           {
-            "name": "modest_cray",
-            "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 51 seconds",
-            "ports": ""
-          },
-          {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 47 minutes",
+            "status": "Up 10 minutes",
             "ports": ""
           }
         ],
@@ -2557,17 +2545,17 @@
         "summary": [
           "실행 중",
           "PM2 없음",
-          "Docker 2개",
+          "Docker 1개",
           "포트 5432, 6012, 6017, 6019"
         ]
       },
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 956,
+        "commitCount": 959,
         "authors": [
           {
-            "count": 473,
+            "count": 475,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2598,15 +2586,31 @@
           }
         ],
         "latestCommit": {
-          "hash": "c611a48",
+          "hash": "e0f34cb",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-02T09:47:14+09:00",
-          "subject": "Merge pull request #377 from Dongyang-Mirae-University-software/fix/companion-negative-mood-reply"
+          "date": "2026-12-02T10:56:29+09:00",
+          "subject": "Merge pull request #379 from Dongyang-Mirae-University-software/fix/medical-chat-stroke-exclusion"
         },
-        "summary": "총 956개 커밋, 상위 계정: skarndaudwls1(473), gosky(37), Jaehe-he(34), 최근: Merge pull request #377 from Dongyang-Mirae-University-software/fix/companion-negative-mood-reply"
+        "summary": "총 959개 커밋, 상위 계정: skarndaudwls1(475), gosky(37), Jaehe-he(34), 최근: Merge pull request #379 from Dongyang-Mirae-University-software/fix/medical-chat-stroke-exclusion"
       },
       "recentFiles": [
+        {
+          "path": "tests/test_medical_stroke_boundary.py",
+          "modifiedAt": "2026-12-02T01:57:18.210Z"
+        },
+        {
+          "path": "tests/test_medical_stroke_exclusion_scope.py",
+          "modifiedAt": "2026-12-02T01:57:18.210Z"
+        },
+        {
+          "path": "tests/test_medical_stroke_palsy.py",
+          "modifiedAt": "2026-12-02T01:57:18.210Z"
+        },
+        {
+          "path": "app/services/chat_keywords.py",
+          "modifiedAt": "2026-12-02T01:57:18.206Z"
+        },
         {
           "path": "tests/test_companion_reply_negative_mood.py",
           "modifiedAt": "2026-12-02T00:49:56.132Z"
@@ -2622,22 +2626,6 @@
         {
           "path": "tests/test_chat_drug_alcohol_headline.py",
           "modifiedAt": "2026-12-02T00:15:43.851Z"
-        },
-        {
-          "path": "app/services/medical_llm_service.py",
-          "modifiedAt": "2026-12-02T00:15:43.847Z"
-        },
-        {
-          "path": "data/companion_review.db-wal",
-          "modifiedAt": "2026-12-01T09:15:14.337Z"
-        },
-        {
-          "path": "data/companion_review.db-shm",
-          "modifiedAt": "2026-12-01T09:15:14.333Z"
-        },
-        {
-          "path": "app/services/chat_keywords.py",
-          "modifiedAt": "2026-12-01T08:34:23.003Z"
         }
       ],
       "summary": [
@@ -2645,8 +2633,8 @@
         "기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, fastapi, Frontend, Backend, AI",
         "DB 사용 추정: PostgreSQL, SQLite",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 956",
-        "Git 상위 계정: skarndaudwls1(473), gosky(37), Jaehe-he(34)"
+        "Git 커밋 수: 959",
+        "Git 상위 계정: skarndaudwls1(475), gosky(37), Jaehe-he(34)"
       ]
     },
     {
@@ -2742,7 +2730,7 @@
         }
       ],
       "structure": {
-        "fileCount": 442,
+        "fileCount": 443,
         "dirCount": 35,
         "mainFolders": [
           "db",
@@ -2838,10 +2826,10 @@
       "git": {
         "isRepo": true,
         "branch": "dev",
-        "commitCount": 2023,
+        "commitCount": 2027,
         "authors": [
           {
-            "count": 1636,
+            "count": 1639,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2867,22 +2855,30 @@
           }
         ],
         "latestCommit": {
-          "hash": "e6c5e74e",
+          "hash": "77c8ee1d",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-02T10:26:30+09:00",
-          "subject": "Merge pull request #534 from Dongyang-Mirae-University-software/fix/ai-stream-scheduler"
+          "date": "2026-12-02T10:56:30+09:00",
+          "subject": "Merge pull request #535 from Dongyang-Mirae-University-software/fix/ai-stream-send-timeout"
         },
-        "summary": "총 2023개 커밋, 상위 계정: skarndaudwls1(1636), skarndaudwls1(65), gosky(4), 최근: Merge pull request #534 from Dongyang-Mirae-University-software/fix/ai-stream-scheduler"
+        "summary": "총 2027개 커밋, 상위 계정: skarndaudwls1(1639), skarndaudwls1(65), gosky(4), 최근: Merge pull request #535 from Dongyang-Mirae-University-software/fix/ai-stream-send-timeout"
       },
       "recentFiles": [
         {
-          "path": "src/main/resources/application.yaml",
-          "modifiedAt": "2026-12-02T01:28:27.633Z"
+          "path": "docs/audit-index.md",
+          "modifiedAt": "2026-12-02T02:00:41.531Z"
         },
         {
           "path": "docs/progress.md",
-          "modifiedAt": "2026-12-02T01:28:27.625Z"
+          "modifiedAt": "2026-12-02T02:00:41.531Z"
+        },
+        {
+          "path": "docs/(2026-12-02) audit-ai-stream-scheduler.md",
+          "modifiedAt": "2026-12-02T02:00:41.527Z"
+        },
+        {
+          "path": "src/main/resources/application.yaml",
+          "modifiedAt": "2026-12-02T01:28:27.633Z"
         },
         {
           "path": "docs/(2026-12-02) audit-impact-scheduler-pool.md",
@@ -2893,19 +2889,11 @@
           "modifiedAt": "2026-12-02T01:28:27.621Z"
         },
         {
-          "path": "docs/audit-index.md",
-          "modifiedAt": "2026-12-02T01:28:27.621Z"
-        },
-        {
           "path": "docs/(2026-12-02) fix-ai-companion-reply-negative-mood.md",
           "modifiedAt": "2026-12-02T01:07:23.836Z"
         },
         {
           "path": "docs/(2026-11-27) audit-companion-followup-rewrite-ops.md",
-          "modifiedAt": "2026-12-02T01:07:23.832Z"
-        },
-        {
-          "path": "docs/(2026-11-28) audit-full-2026-11-end.md",
           "modifiedAt": "2026-12-02T01:07:23.832Z"
         }
       ],
@@ -2914,8 +2902,8 @@
         "기술 추정: Java, Spring, Frontend, Backend",
         "DB 사용 추정: PostgreSQL, Redis",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 2023",
-        "Git 상위 계정: skarndaudwls1(1636), skarndaudwls1(65), gosky(4)"
+        "Git 커밋 수: 2027",
+        "Git 상위 계정: skarndaudwls1(1639), skarndaudwls1(65), gosky(4)"
       ]
     },
     {

@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeAiServer`
 - 분류: AI 서버
-- 점검 시각: 2026-12-02 10:38:26 KST
+- 점검 시각: 2026-12-02 11:08:35 KST
 
 ## 추정 기술 스택
 
@@ -44,7 +44,7 @@
 
 ## 주요 폴더 구조
 
-- 파일 개수: 2374
+- 파일 개수: 2375
 - 디렉토리 개수: 108
 - 주요 폴더: app, data, docs, models, scripts, tests, tools
 - 주요 경로: app, app/core, app/data, app/database, app/models, app/prompts, app/routers, app/schemas, app/services, app/services/companion, app/services/companion/prompts, app/static, app/static/game, app/utils, models, models/companion, models/companion/face-detect, models/companion/face-emotion, models/companion/llm, models/companion/llm/exaone-3.5-2.4b
@@ -59,32 +59,32 @@
 
 - 상태: 실행 중
 - 관련 포트: 1000, 1800, 2000, 5428, 5432, 6012, 6017, 6019, 14892, 40000
-- 관련 Docker 컨테이너: modest_cray, silverbridge-ai-server
+- 관련 Docker 컨테이너: silverbridge-ai-server
 - 관련 PM2 프로세스: 확인 불가
 
 ## Git 커밋 현황
 
 - 브랜치: main
-- 총 커밋 수: 956
+- 총 커밋 수: 959
 - 계정별 커밋 수:
-  - skarndaudwls1 <skarndaudwls@gmail.com>: 473
+  - skarndaudwls1 <skarndaudwls@gmail.com>: 475
   - gosky <lovesky00317@gmail.com>: 37
   - Jaehe-he <hywuljh1@naver.com>: 34
   - gosky <gosky@gosky.kr>: 22
   - namgung <skarndaudwls@gmail.com>: 10
   - AI 말벗 담당 <ai-part@local>: 5
-- 최근 커밋: c611a48 / namgung <skarndaudwls@gmail.com> / Merge pull request #377 from Dongyang-Mirae-University-software/fix/companion-negative-mood-reply
+- 최근 커밋: e0f34cb / namgung <skarndaudwls@gmail.com> / Merge pull request #379 from Dongyang-Mirae-University-software/fix/medical-chat-stroke-exclusion
 
 ## 최근 수정 파일
 
+- tests/test_medical_stroke_boundary.py (2026-12-02 10:57:18 KST)
+- tests/test_medical_stroke_exclusion_scope.py (2026-12-02 10:57:18 KST)
+- tests/test_medical_stroke_palsy.py (2026-12-02 10:57:18 KST)
+- app/services/chat_keywords.py (2026-12-02 10:57:18 KST)
 - tests/test_companion_reply_negative_mood.py (2026-12-02 09:49:56 KST)
 - app/services/companion/reply_service.py (2026-12-02 09:49:56 KST)
 - tests/test_chat_answer_quality.py (2026-12-02 09:15:43 KST)
 - tests/test_chat_drug_alcohol_headline.py (2026-12-02 09:15:43 KST)
-- app/services/medical_llm_service.py (2026-12-02 09:15:43 KST)
-- data/companion_review.db-wal (2026-12-01 18:15:14 KST)
-- data/companion_review.db-shm (2026-12-01 18:15:14 KST)
-- app/services/chat_keywords.py (2026-12-01 17:34:23 KST)
 
 ## 점검 결과 요약
 
@@ -92,5 +92,5 @@
 - 기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, fastapi, Frontend, Backend, AI
 - DB 사용 추정: PostgreSQL, SQLite
 - 실행 상태: 실행 중
-- Git 커밋 수: 956
-- Git 상위 계정: skarndaudwls1(473), gosky(37), Jaehe-he(34)
+- Git 커밋 수: 959
+- Git 상위 계정: skarndaudwls1(475), gosky(37), Jaehe-he(34)
