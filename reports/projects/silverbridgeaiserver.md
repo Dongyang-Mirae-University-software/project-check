@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeAiServer`
 - 분류: AI 서버
-- 점검 시각: 2026-12-02 13:46:23 KST
+- 점검 시각: 2026-12-02 14:16:29 KST
 
 ## 추정 기술 스택
 
@@ -44,7 +44,7 @@
 
 ## 주요 폴더 구조
 
-- 파일 개수: 2376
+- 파일 개수: 2377
 - 디렉토리 개수: 108
 - 주요 폴더: app, data, docs, models, scripts, tests, tools
 - 주요 경로: app, app/core, app/data, app/database, app/models, app/prompts, app/routers, app/schemas, app/services, app/services/companion, app/services/companion/prompts, app/static, app/static/game, app/utils, models, models/companion, models/companion/face-detect, models/companion/face-emotion, models/companion/llm, models/companion/llm/exaone-3.5-2.4b
@@ -65,26 +65,26 @@
 ## Git 커밋 현황
 
 - 브랜치: main
-- 총 커밋 수: 963
+- 총 커밋 수: 965
 - 계정별 커밋 수:
-  - skarndaudwls1 <skarndaudwls@gmail.com>: 476
+  - skarndaudwls1 <skarndaudwls@gmail.com>: 477
   - gosky <lovesky00317@gmail.com>: 37
   - Jaehe-he <hywuljh1@naver.com>: 34
   - gosky <gosky@gosky.kr>: 22
   - namgung <skarndaudwls@gmail.com>: 10
   - AI 말벗 담당 <ai-part@local>: 5
-- 최근 커밋: 6fc76a8 / namgung <skarndaudwls@gmail.com> / Merge pull request #380 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-378-audit
+- 최근 커밋: e092bd6 / namgung <skarndaudwls@gmail.com> / Merge pull request #381 from Dongyang-Mirae-University-software/fix/chat-stroke-broad
 
 ## 최근 수정 파일
 
+- app/services/chat_keywords.py (2026-12-02 13:46:51 KST)
+- tests/test_emergency_keyword_gaps.py (2026-12-02 13:46:51 KST)
+- tests/test_medical_stroke_boundary.py (2026-12-02 13:46:51 KST)
+- tests/test_medical_stroke_broad.py (2026-12-02 13:46:51 KST)
+- tests/test_medical_stroke_exclusion_scope.py (2026-12-02 13:46:51 KST)
+- tests/test_medical_stroke_palsy.py (2026-12-02 13:46:51 KST)
+- tests/test_router_fallback_emergency.py (2026-12-02 13:46:51 KST)
 - app/services/medical_llm_service.py (2026-12-02 13:22:00 KST)
-- docs/audits/2026-12-02-drug-alcohol-audit-fix-378-audit.md (2026-12-02 13:22:00 KST)
-- tests/test_chat_drug_alcohol_headline.py (2026-12-02 13:22:00 KST)
-- data/postgres/pg_wal/000000010000000000000009 (2026-12-02 11:15:58 KST)
-- data/postgres/base/16384/pg_internal.init (2026-12-02 11:15:46 KST)
-- data/postgres/global/pg_internal.init (2026-12-02 11:15:46 KST)
-- data/postgres/postmaster.pid (2026-12-02 11:15:43 KST)
-- data/postgres/global/pg_control (2026-12-02 11:15:43 KST)
 
 ## 점검 결과 요약
 
@@ -92,5 +92,5 @@
 - 기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, fastapi, Frontend, Backend, AI
 - DB 사용 추정: PostgreSQL, SQLite
 - 실행 상태: 실행 중
-- Git 커밋 수: 963
-- Git 상위 계정: skarndaudwls1(476), gosky(37), Jaehe-he(34)
+- Git 커밋 수: 965
+- Git 상위 계정: skarndaudwls1(477), gosky(37), Jaehe-he(34)

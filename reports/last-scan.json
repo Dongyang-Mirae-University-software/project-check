@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-02T04:46:21.447Z",
-  "generatedAtKst": "2026-12-02 13:46:21 KST",
+  "generatedAt": "2026-12-02T05:16:27.483Z",
+  "generatedAtKst": "2026-12-02 14:16:27 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9835
+          "count": 9836
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,21 +30,21 @@
           "count": 17
         }
       ],
-      "count": 9903
+      "count": 9904
     },
     {
       "name": "skarndaudwls1",
       "emails": [
         {
           "email": "skarndaudwls@gmail.com",
-          "count": 2660
+          "count": 2661
         },
         {
           "email": "skarndaudwls1@gmail.com",
           "count": 89
         }
       ],
-      "count": 2749
+      "count": 2750
     },
     {
       "name": "YUNA0222",
@@ -1755,22 +1755,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9698,
+        "commitCount": 9699,
         "authors": [
           {
-            "count": 9698,
+            "count": 9699,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "3d26ef68ac",
+          "hash": "96f55d73a0",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-02T13:16:19+09:00",
+          "date": "2026-12-02T13:46:25+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9698개 커밋, 상위 계정: gosky(9698), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9699개 커밋, 상위 계정: gosky(9699), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1811,8 +1811,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9698",
-        "Git 상위 계정: gosky(9698)"
+        "Git 커밋 수: 9699",
+        "Git 상위 계정: gosky(9699)"
       ]
     },
     {
@@ -2270,7 +2270,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 23 minutes",
+            "status": "Up 29 minutes",
             "ports": ""
           }
         ],
@@ -2456,7 +2456,7 @@
         }
       ],
       "structure": {
-        "fileCount": 2376,
+        "fileCount": 2377,
         "dirCount": 108,
         "mainFolders": [
           "app",
@@ -2513,7 +2513,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 23 minutes",
+            "status": "Up 29 minutes",
             "ports": ""
           }
         ],
@@ -2544,10 +2544,10 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 963,
+        "commitCount": 965,
         "authors": [
           {
-            "count": 476,
+            "count": 477,
             "name": "skarndaudwls1",
             "email": "skarndaudwls@gmail.com"
           },
@@ -2578,46 +2578,46 @@
           }
         ],
         "latestCommit": {
-          "hash": "6fc76a8",
+          "hash": "e092bd6",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-02T13:16:21+09:00",
-          "subject": "Merge pull request #380 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-378-audit"
+          "date": "2026-12-02T13:46:20+09:00",
+          "subject": "Merge pull request #381 from Dongyang-Mirae-University-software/fix/chat-stroke-broad"
         },
-        "summary": "총 963개 커밋, 상위 계정: skarndaudwls1(476), gosky(37), Jaehe-he(34), 최근: Merge pull request #380 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-378-audit"
+        "summary": "총 965개 커밋, 상위 계정: skarndaudwls1(477), gosky(37), Jaehe-he(34), 최근: Merge pull request #381 from Dongyang-Mirae-University-software/fix/chat-stroke-broad"
       },
       "recentFiles": [
         {
+          "path": "app/services/chat_keywords.py",
+          "modifiedAt": "2026-12-02T04:46:51.554Z"
+        },
+        {
+          "path": "tests/test_emergency_keyword_gaps.py",
+          "modifiedAt": "2026-12-02T04:46:51.554Z"
+        },
+        {
+          "path": "tests/test_medical_stroke_boundary.py",
+          "modifiedAt": "2026-12-02T04:46:51.554Z"
+        },
+        {
+          "path": "tests/test_medical_stroke_broad.py",
+          "modifiedAt": "2026-12-02T04:46:51.554Z"
+        },
+        {
+          "path": "tests/test_medical_stroke_exclusion_scope.py",
+          "modifiedAt": "2026-12-02T04:46:51.554Z"
+        },
+        {
+          "path": "tests/test_medical_stroke_palsy.py",
+          "modifiedAt": "2026-12-02T04:46:51.554Z"
+        },
+        {
+          "path": "tests/test_router_fallback_emergency.py",
+          "modifiedAt": "2026-12-02T04:46:51.554Z"
+        },
+        {
           "path": "app/services/medical_llm_service.py",
           "modifiedAt": "2026-12-02T04:22:00.114Z"
-        },
-        {
-          "path": "docs/audits/2026-12-02-drug-alcohol-audit-fix-378-audit.md",
-          "modifiedAt": "2026-12-02T04:22:00.114Z"
-        },
-        {
-          "path": "tests/test_chat_drug_alcohol_headline.py",
-          "modifiedAt": "2026-12-02T04:22:00.114Z"
-        },
-        {
-          "path": "data/postgres/pg_wal/000000010000000000000009",
-          "modifiedAt": "2026-12-02T02:15:58.798Z"
-        },
-        {
-          "path": "data/postgres/base/16384/pg_internal.init",
-          "modifiedAt": "2026-12-02T02:15:46.286Z"
-        },
-        {
-          "path": "data/postgres/global/pg_internal.init",
-          "modifiedAt": "2026-12-02T02:15:46.286Z"
-        },
-        {
-          "path": "data/postgres/postmaster.pid",
-          "modifiedAt": "2026-12-02T02:15:43.926Z"
-        },
-        {
-          "path": "data/postgres/global/pg_control",
-          "modifiedAt": "2026-12-02T02:15:43.918Z"
         }
       ],
       "summary": [
@@ -2625,8 +2625,8 @@
         "기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, fastapi, Frontend, Backend, AI",
         "DB 사용 추정: PostgreSQL, SQLite",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 963",
-        "Git 상위 계정: skarndaudwls1(476), gosky(37), Jaehe-he(34)"
+        "Git 커밋 수: 965",
+        "Git 상위 계정: skarndaudwls1(477), gosky(37), Jaehe-he(34)"
       ]
     },
     {
