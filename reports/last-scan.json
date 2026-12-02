@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-02T02:15:24.579Z",
-  "generatedAtKst": "2026-12-02 11:15:24 KST",
+  "generatedAt": "2026-12-02T02:45:57.763Z",
+  "generatedAtKst": "2026-12-02 11:45:57 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9830
+          "count": 9831
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 9898
+      "count": 9899
     },
     {
       "name": "skarndaudwls1",
@@ -921,19 +921,19 @@
           {
             "name": "chatsilverbridge-api-1",
             "image": "chatsilverbridge-api:latest",
-            "status": "Up 8 seconds",
+            "status": "Up 30 minutes",
             "ports": "127.0.0.1:6012->6012/tcp"
           },
           {
             "name": "chatsilverbridge-mysql-1",
             "image": "mysql:8.0",
-            "status": "Up 8 seconds (health: starting)",
+            "status": "Up 30 minutes (healthy)",
             "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
           },
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 8 seconds",
+            "status": "Up 30 minutes",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1159,23 +1159,23 @@
       "recentFiles": [
         {
           "path": "mysql-data/#innodb_redo/#ib_redo9",
-          "modifiedAt": "2026-12-02T02:15:48.598Z"
+          "modifiedAt": "2026-12-02T02:17:48.611Z"
         },
         {
           "path": "mysql-data/#ib_16384_0.dblwr",
-          "modifiedAt": "2026-12-02T02:15:48.494Z"
+          "modifiedAt": "2026-12-02T02:17:48.503Z"
+        },
+        {
+          "path": "mysql-data/undo_001",
+          "modifiedAt": "2026-12-02T02:17:48.503Z"
+        },
+        {
+          "path": "mysql-data/undo_002",
+          "modifiedAt": "2026-12-02T02:17:48.503Z"
         },
         {
           "path": "mysql-data/mysql.ibd",
           "modifiedAt": "2026-12-02T02:15:48.494Z"
-        },
-        {
-          "path": "mysql-data/undo_001",
-          "modifiedAt": "2026-12-02T02:15:47.506Z"
-        },
-        {
-          "path": "mysql-data/undo_002",
-          "modifiedAt": "2026-12-02T02:15:47.506Z"
         },
         {
           "path": "mysql-data/ibtmp1",
@@ -1319,7 +1319,7 @@
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 8 seconds",
+            "status": "Up 30 minutes",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1755,22 +1755,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9693,
+        "commitCount": 9694,
         "authors": [
           {
-            "count": 9693,
+            "count": 9694,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "1355c58b10",
+          "hash": "30ccb448e9",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-02T11:08:38+09:00",
+          "date": "2026-12-02T11:15:55+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9693개 커밋, 상위 계정: gosky(9693), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9694개 커밋, 상위 계정: gosky(9694), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1811,8 +1811,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9693",
-        "Git 상위 계정: gosky(9693)"
+        "Git 커밋 수: 9694",
+        "Git 상위 계정: gosky(9694)"
       ]
     },
     {
@@ -2270,7 +2270,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 8 seconds",
+            "status": "Up 30 minutes",
             "ports": ""
           }
         ],
@@ -2513,12 +2513,13 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 8 seconds",
+            "status": "Up 30 minutes",
             "ports": ""
           }
         ],
         "ports": [
           6012,
+          6017,
           6019
         ],
         "allCandidatePorts": [
@@ -2537,7 +2538,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 1개",
-          "포트 6012, 6019"
+          "포트 6012, 6017, 6019"
         ]
       },
       "git": {
@@ -2587,6 +2588,10 @@
       },
       "recentFiles": [
         {
+          "path": "data/postgres/pg_wal/000000010000000000000009",
+          "modifiedAt": "2026-12-02T02:15:58.798Z"
+        },
+        {
           "path": "data/postgres/base/16384/pg_internal.init",
           "modifiedAt": "2026-12-02T02:15:46.286Z"
         },
@@ -2600,10 +2605,6 @@
         },
         {
           "path": "data/postgres/global/pg_control",
-          "modifiedAt": "2026-12-02T02:15:43.918Z"
-        },
-        {
-          "path": "data/postgres/pg_wal/000000010000000000000009",
           "modifiedAt": "2026-12-02T02:15:43.918Z"
         },
         {
@@ -3495,12 +3496,13 @@
           {
             "name": "silverbridgereservation-reservation-api-1",
             "image": "silverbridgereservation-reservation-api",
-            "status": "Up 8 seconds",
+            "status": "Up 30 minutes",
             "ports": "127.0.0.1:6015->6015/tcp"
           }
         ],
         "ports": [
           6015,
+          6017,
           6018
         ],
         "allCandidatePorts": [
@@ -3514,7 +3516,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 1개",
-          "포트 6015, 6018"
+          "포트 6015, 6017, 6018"
         ]
       },
       "git": {
@@ -4545,13 +4547,13 @@
           {
             "name": "whitehousebe-api-1",
             "image": "whitehousebe-api",
-            "status": "Up 2 seconds",
+            "status": "Up 30 minutes",
             "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
           },
           {
             "name": "whitehousebe-db-1",
             "image": "postgres:16",
-            "status": "Up 8 seconds (health: starting)",
+            "status": "Up 30 minutes (healthy)",
             "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
           }
         ],
@@ -4996,7 +4998,7 @@
           {
             "name": "whitehousefe-web",
             "image": "whitehousefe-web",
-            "status": "Up 8 seconds",
+            "status": "Up 30 minutes",
             "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
           }
         ],
