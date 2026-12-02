@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-02T14:18:14.187Z",
-  "generatedAtKst": "2026-12-02 23:18:14 KST",
+  "generatedAt": "2026-12-02T14:48:20.410Z",
+  "generatedAtKst": "2026-12-02 23:48:20 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9854
+          "count": 9855
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 9922
+      "count": 9923
     },
     {
       "name": "skarndaudwls1",
@@ -921,19 +921,19 @@
           {
             "name": "chatsilverbridge-api-1",
             "image": "chatsilverbridge-api:latest",
-            "status": "Up 12 hours",
+            "status": "Up 13 hours",
             "ports": "127.0.0.1:6012->6012/tcp"
           },
           {
             "name": "chatsilverbridge-mysql-1",
             "image": "mysql:8.0",
-            "status": "Up 12 hours (healthy)",
+            "status": "Up 13 hours (healthy)",
             "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
           },
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 12 hours",
+            "status": "Up 13 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1319,7 +1319,7 @@
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 12 hours",
+            "status": "Up 13 hours",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1755,22 +1755,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9717,
+        "commitCount": 9718,
         "authors": [
           {
-            "count": 9717,
+            "count": 9718,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "f60407e1d1",
+          "hash": "dbdf68ecc6",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-02T22:48:11+09:00",
+          "date": "2026-12-02T23:18:17+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9717개 커밋, 상위 계정: gosky(9717), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9718개 커밋, 상위 계정: gosky(9718), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1811,8 +1811,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9717",
-        "Git 상위 계정: gosky(9717)"
+        "Git 커밋 수: 9718",
+        "Git 상위 계정: gosky(9718)"
       ]
     },
     {
@@ -2588,36 +2588,36 @@
       },
       "recentFiles": [
         {
-          "path": "app/services/chat_keywords.py",
-          "modifiedAt": "2026-12-02T04:46:51.554Z"
+          "path": "data/postgres/base/16384/pg_internal.init",
+          "modifiedAt": "2026-12-02T14:39:31.301Z"
         },
         {
-          "path": "tests/test_emergency_keyword_gaps.py",
-          "modifiedAt": "2026-12-02T04:46:51.554Z"
+          "path": "data/postgres/global/pg_internal.init",
+          "modifiedAt": "2026-12-02T14:39:31.277Z"
         },
         {
-          "path": "tests/test_medical_stroke_boundary.py",
-          "modifiedAt": "2026-12-02T04:46:51.554Z"
+          "path": "data/postgres/pg_wal/000000010000000000000009",
+          "modifiedAt": "2026-12-02T14:38:21.850Z"
         },
         {
-          "path": "tests/test_medical_stroke_broad.py",
-          "modifiedAt": "2026-12-02T04:46:51.554Z"
+          "path": "data/postgres/postmaster.pid",
+          "modifiedAt": "2026-12-02T14:38:14.918Z"
         },
         {
-          "path": "tests/test_medical_stroke_exclusion_scope.py",
-          "modifiedAt": "2026-12-02T04:46:51.554Z"
+          "path": "data/postgres/global/pg_control",
+          "modifiedAt": "2026-12-02T14:38:12.002Z"
         },
         {
-          "path": "tests/test_medical_stroke_palsy.py",
-          "modifiedAt": "2026-12-02T04:46:51.554Z"
+          "path": "data/postgres/pg_multixact/offsets/0000",
+          "modifiedAt": "2026-12-02T14:38:11.518Z"
         },
         {
-          "path": "tests/test_router_fallback_emergency.py",
-          "modifiedAt": "2026-12-02T04:46:51.554Z"
+          "path": "data/postgres/pg_subtrans/0000",
+          "modifiedAt": "2026-12-02T14:38:11.494Z"
         },
         {
-          "path": "app/services/medical_llm_service.py",
-          "modifiedAt": "2026-12-02T04:22:00.114Z"
+          "path": "data/postgres/pg_xact/0000",
+          "modifiedAt": "2026-12-02T14:38:11.410Z"
         }
       ],
       "summary": [
@@ -3496,7 +3496,7 @@
           {
             "name": "silverbridgereservation-reservation-api-1",
             "image": "silverbridgereservation-reservation-api",
-            "status": "Up 12 hours",
+            "status": "Up 13 hours",
             "ports": "127.0.0.1:6015->6015/tcp"
           }
         ],
@@ -4547,13 +4547,13 @@
           {
             "name": "whitehousebe-api-1",
             "image": "whitehousebe-api",
-            "status": "Up 12 hours",
+            "status": "Up 13 hours",
             "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
           },
           {
             "name": "whitehousebe-db-1",
             "image": "postgres:16",
-            "status": "Up 12 hours (healthy)",
+            "status": "Up 13 hours (healthy)",
             "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
           }
         ],
@@ -4998,7 +4998,7 @@
           {
             "name": "whitehousefe-web",
             "image": "whitehousefe-web",
-            "status": "Up 12 hours",
+            "status": "Up 13 hours",
             "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
           }
         ],

@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeAiServer`
 - 분류: AI 서버
-- 점검 시각: 2026-12-02 23:18:16 KST
+- 점검 시각: 2026-12-02 23:48:22 KST
 
 ## 추정 기술 스택
 
@@ -77,14 +77,14 @@
 
 ## 최근 수정 파일
 
-- app/services/chat_keywords.py (2026-12-02 13:46:51 KST)
-- tests/test_emergency_keyword_gaps.py (2026-12-02 13:46:51 KST)
-- tests/test_medical_stroke_boundary.py (2026-12-02 13:46:51 KST)
-- tests/test_medical_stroke_broad.py (2026-12-02 13:46:51 KST)
-- tests/test_medical_stroke_exclusion_scope.py (2026-12-02 13:46:51 KST)
-- tests/test_medical_stroke_palsy.py (2026-12-02 13:46:51 KST)
-- tests/test_router_fallback_emergency.py (2026-12-02 13:46:51 KST)
-- app/services/medical_llm_service.py (2026-12-02 13:22:00 KST)
+- data/postgres/base/16384/pg_internal.init (2026-12-02 23:39:31 KST)
+- data/postgres/global/pg_internal.init (2026-12-02 23:39:31 KST)
+- data/postgres/pg_wal/000000010000000000000009 (2026-12-02 23:38:21 KST)
+- data/postgres/postmaster.pid (2026-12-02 23:38:14 KST)
+- data/postgres/global/pg_control (2026-12-02 23:38:12 KST)
+- data/postgres/pg_multixact/offsets/0000 (2026-12-02 23:38:11 KST)
+- data/postgres/pg_subtrans/0000 (2026-12-02 23:38:11 KST)
+- data/postgres/pg_xact/0000 (2026-12-02 23:38:11 KST)
 
 ## 점검 결과 요약
 
