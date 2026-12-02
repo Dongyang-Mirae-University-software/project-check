@@ -6,15 +6,15 @@
 - AI 서버 프로젝트 개수: 6
 - DB 사용 프로젝트 개수: 10
 - Git 저장소 프로젝트 개수: 16
-- 실행 중인 서비스 개수: 17
-- 꺼져 있는 서비스 개수: 8
-- 마지막 스캔 시간: 2026-12-02 11:08:31 KST
+- 실행 중인 서비스 개수: 15
+- 꺼져 있는 서비스 개수: 10
+- 마지막 스캔 시간: 2026-12-02 11:15:24 KST
 
 ## 계정별 커밋 수
 
 | 계정 | 이메일별 커밋 수 | 합산 커밋 수 |
 | --- | --- | ---: |
-| gosky | lovesky00317@gmail.com (9829); gosky@gosky.kr (51); gosky.dev@gmail.com (17) | 9897 |
+| gosky | lovesky00317@gmail.com (9830); gosky@gosky.kr (51); gosky.dev@gmail.com (17) | 9898 |
 | skarndaudwls1 | skarndaudwls@gmail.com (2653); skarndaudwls1@gmail.com (89) | 2742 |
 | YUNA0222 | gold8077@gmail.com (1441); 89885846+yuna0222@users.noreply.github.com (18) | 1459 |
 | Jaehe-he | hywuljh1@naver.com (757) | 757 |
@@ -25,7 +25,7 @@
 ## 프로젝트 목록
 
 - 자료 | 기타 | 확인 불가 | DB 미사용
-- AiSilverBridgeSky | AI 서버 | 실행 중 | DB 미사용
+- AiSilverBridgeSky | AI 서버 | 정지 | DB 미사용
 - backups | 기타 | 확인 불가 | DB 미사용
 - CharacterAi | AI 서버 | 정지 | DB 미사용
 - ChatSilverBridge | AI 서버 | 실행 중 | DB 미사용
@@ -48,4 +48,4 @@
 - WhitehouseBE | 백엔드 | 실행 중 | DB 사용
 - WhiteHouseBELJH | 백엔드 | 실행 중 | DB 사용
 - WhitehouseFE | 프론트엔드 | 실행 중 | DB 미사용
-- xai-credit-scoring_sky | AI 서버 | 실행 중 | DB 사용
+- xai-credit-scoring_sky | AI 서버 | 정지 | DB 사용

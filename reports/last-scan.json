@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-02T02:08:31.746Z",
-  "generatedAtKst": "2026-12-02 11:08:31 KST",
+  "generatedAt": "2026-12-02T02:15:24.579Z",
+  "generatedAtKst": "2026-12-02 11:15:24 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -10,8 +10,8 @@
     "ai": 6,
     "db": 10,
     "gitRepos": 16,
-    "running": 17,
-    "stopped": 8
+    "running": 15,
+    "stopped": 10
   },
   "gitAuthors": [
     {
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 9829
+          "count": 9830
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 9897
+      "count": 9898
     },
     {
       "name": "skarndaudwls1",
@@ -387,13 +387,11 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          8000
-        ],
+        "ports": [],
         "allCandidatePorts": [
           1280,
           3099,
@@ -403,10 +401,7 @@
           14122
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 8000"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -472,7 +467,7 @@
         "분류: AI 서버",
         "기술 추정: Python, FastAPI, Uvicorn, Pydantic, fastapi, Frontend, Backend, AI",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 2",
         "Git 상위 계정: gosky(8), gosky(1)"
       ]
@@ -926,19 +921,19 @@
           {
             "name": "chatsilverbridge-api-1",
             "image": "chatsilverbridge-api:latest",
-            "status": "Up 2 days",
+            "status": "Up 8 seconds",
             "ports": "127.0.0.1:6012->6012/tcp"
           },
           {
             "name": "chatsilverbridge-mysql-1",
             "image": "mysql:8.0",
-            "status": "Up 2 days (healthy)",
+            "status": "Up 8 seconds (health: starting)",
             "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
           },
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 2 days",
+            "status": "Up 8 seconds",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1107,7 +1102,7 @@
         }
       ],
       "structure": {
-        "fileCount": 187,
+        "fileCount": 188,
         "dirCount": 8,
         "mainFolders": [
           "backup",
@@ -1164,35 +1159,35 @@
       "recentFiles": [
         {
           "path": "mysql-data/#innodb_redo/#ib_redo9",
-          "modifiedAt": "2026-11-30T02:10:13.543Z"
+          "modifiedAt": "2026-12-02T02:15:48.598Z"
         },
         {
           "path": "mysql-data/#ib_16384_0.dblwr",
-          "modifiedAt": "2026-11-30T02:10:13.419Z"
-        },
-        {
-          "path": "mysql-data/undo_001",
-          "modifiedAt": "2026-11-30T02:10:13.419Z"
-        },
-        {
-          "path": "mysql-data/undo_002",
-          "modifiedAt": "2026-11-30T02:10:13.419Z"
+          "modifiedAt": "2026-12-02T02:15:48.494Z"
         },
         {
           "path": "mysql-data/mysql.ibd",
-          "modifiedAt": "2026-11-30T02:08:13.410Z"
+          "modifiedAt": "2026-12-02T02:15:48.494Z"
+        },
+        {
+          "path": "mysql-data/undo_001",
+          "modifiedAt": "2026-12-02T02:15:47.506Z"
+        },
+        {
+          "path": "mysql-data/undo_002",
+          "modifiedAt": "2026-12-02T02:15:47.506Z"
         },
         {
           "path": "mysql-data/ibtmp1",
-          "modifiedAt": "2026-11-30T02:08:12.410Z"
-        },
-        {
-          "path": "mysql-data/ibdata1",
-          "modifiedAt": "2026-11-30T02:08:11.414Z"
+          "modifiedAt": "2026-12-02T02:15:47.494Z"
         },
         {
           "path": "mysql-data/#innodb_temp/temp_1.ibt",
-          "modifiedAt": "2026-11-30T02:08:11.410Z"
+          "modifiedAt": "2026-12-02T02:15:46.494Z"
+        },
+        {
+          "path": "mysql-data/#innodb_temp/temp_10.ibt",
+          "modifiedAt": "2026-12-02T02:15:46.494Z"
         }
       ],
       "summary": [
@@ -1324,7 +1319,7 @@
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 2 days",
+            "status": "Up 8 seconds",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1723,15 +1718,13 @@
             "cwd": "/home/apps/SilverBridgeSky/project-check",
             "script": "/home/apps/SilverBridgeSky/project-check/src/monitor.js",
             "status": "online",
-            "pid": 1923
+            "pid": 2184
           }
         ],
         "docker": [],
         "ports": [
           1433,
-          3306,
-          5432,
-          6379
+          3306
         ],
         "allCandidatePorts": [
           1000,
@@ -1756,28 +1749,28 @@
           "실행 중",
           "PM2 1개",
           "Docker 없음",
-          "포트 1433, 3306, 5432, 6379"
+          "포트 1433, 3306"
         ]
       },
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 9692,
+        "commitCount": 9693,
         "authors": [
           {
-            "count": 9692,
+            "count": 9693,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "4872720c85",
+          "hash": "1355c58b10",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-02T10:38:29+09:00",
+          "date": "2026-12-02T11:08:38+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 9692개 커밋, 상위 계정: gosky(9692), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 9693개 커밋, 상위 계정: gosky(9693), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1818,8 +1811,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 9692",
-        "Git 상위 계정: gosky(9692)"
+        "Git 커밋 수: 9693",
+        "Git 상위 계정: gosky(9693)"
       ]
     },
     {
@@ -2277,7 +2270,7 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 10 minutes",
+            "status": "Up 8 seconds",
             "ports": ""
           }
         ],
@@ -2520,14 +2513,12 @@
           {
             "name": "silverbridge-ai-server",
             "image": "silverbridgeaiserver-ai-server",
-            "status": "Up 10 minutes",
+            "status": "Up 8 seconds",
             "ports": ""
           }
         ],
         "ports": [
-          5432,
           6012,
-          6017,
           6019
         ],
         "allCandidatePorts": [
@@ -2546,13 +2537,13 @@
           "실행 중",
           "PM2 없음",
           "Docker 1개",
-          "포트 5432, 6012, 6017, 6019"
+          "포트 6012, 6019"
         ]
       },
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 959,
+        "commitCount": 961,
         "authors": [
           {
             "count": 475,
@@ -2586,46 +2577,46 @@
           }
         ],
         "latestCommit": {
-          "hash": "e0f34cb",
+          "hash": "d58e55d",
           "author": "namgung",
           "email": "skarndaudwls@gmail.com",
-          "date": "2026-12-02T10:56:29+09:00",
-          "subject": "Merge pull request #379 from Dongyang-Mirae-University-software/fix/medical-chat-stroke-exclusion"
+          "date": "2026-12-02T11:09:52+09:00",
+          "subject": "Merge pull request #378 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-audit"
         },
-        "summary": "총 959개 커밋, 상위 계정: skarndaudwls1(475), gosky(37), Jaehe-he(34), 최근: Merge pull request #379 from Dongyang-Mirae-University-software/fix/medical-chat-stroke-exclusion"
+        "summary": "총 961개 커밋, 상위 계정: skarndaudwls1(475), gosky(37), Jaehe-he(34), 최근: Merge pull request #378 from Dongyang-Mirae-University-software/fix/chat-drug-alcohol-audit"
       },
       "recentFiles": [
         {
-          "path": "tests/test_medical_stroke_boundary.py",
-          "modifiedAt": "2026-12-02T01:57:18.210Z"
+          "path": "data/postgres/base/16384/pg_internal.init",
+          "modifiedAt": "2026-12-02T02:15:46.286Z"
         },
         {
-          "path": "tests/test_medical_stroke_exclusion_scope.py",
-          "modifiedAt": "2026-12-02T01:57:18.210Z"
+          "path": "data/postgres/global/pg_internal.init",
+          "modifiedAt": "2026-12-02T02:15:46.286Z"
         },
         {
-          "path": "tests/test_medical_stroke_palsy.py",
-          "modifiedAt": "2026-12-02T01:57:18.210Z"
+          "path": "data/postgres/postmaster.pid",
+          "modifiedAt": "2026-12-02T02:15:43.926Z"
         },
         {
-          "path": "app/services/chat_keywords.py",
-          "modifiedAt": "2026-12-02T01:57:18.206Z"
+          "path": "data/postgres/global/pg_control",
+          "modifiedAt": "2026-12-02T02:15:43.918Z"
         },
         {
-          "path": "tests/test_companion_reply_negative_mood.py",
-          "modifiedAt": "2026-12-02T00:49:56.132Z"
+          "path": "data/postgres/pg_wal/000000010000000000000009",
+          "modifiedAt": "2026-12-02T02:15:43.918Z"
         },
         {
-          "path": "app/services/companion/reply_service.py",
-          "modifiedAt": "2026-12-02T00:49:56.128Z"
+          "path": "data/postgres/pg_multixact/offsets/0000",
+          "modifiedAt": "2026-12-02T02:15:43.910Z"
         },
         {
-          "path": "tests/test_chat_answer_quality.py",
-          "modifiedAt": "2026-12-02T00:15:43.851Z"
+          "path": "data/postgres/pg_subtrans/0000",
+          "modifiedAt": "2026-12-02T02:15:43.910Z"
         },
         {
-          "path": "tests/test_chat_drug_alcohol_headline.py",
-          "modifiedAt": "2026-12-02T00:15:43.851Z"
+          "path": "data/postgres/pg_xact/0000",
+          "modifiedAt": "2026-12-02T02:15:43.910Z"
         }
       ],
       "summary": [
@@ -2633,7 +2624,7 @@
         "기술 추정: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, PostgreSQL, PyTorch, Transformers, fastapi, Frontend, Backend, AI",
         "DB 사용 추정: PostgreSQL, SQLite",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 959",
+        "Git 커밋 수: 961",
         "Git 상위 계정: skarndaudwls1(475), gosky(37), Jaehe-he(34)"
       ]
     },
@@ -2782,12 +2773,10 @@
         "pm2": [],
         "docker": [],
         "ports": [
-          5432,
           6011,
           6013,
           6014,
           6015,
-          6379,
           6510,
           6511,
           6513,
@@ -2820,7 +2809,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 5432, 6011, 6013, 6014, 6015, 6379, 6510, 6511, 6513, 6514"
+          "포트 6011, 6013, 6014, 6015, 6510, 6511, 6513, 6514"
         ]
       },
       "git": {
@@ -3051,8 +3040,7 @@
           6000,
           6010,
           6015,
-          6510,
-          8000
+          6510
         ],
         "allCandidatePorts": [
           1200,
@@ -3073,7 +3061,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 6000, 6010, 6015, 6510, 8000"
+          "포트 6000, 6010, 6015, 6510"
         ]
       },
       "git": {
@@ -3507,13 +3495,12 @@
           {
             "name": "silverbridgereservation-reservation-api-1",
             "image": "silverbridgereservation-reservation-api",
-            "status": "Up 2 days",
+            "status": "Up 8 seconds",
             "ports": "127.0.0.1:6015->6015/tcp"
           }
         ],
         "ports": [
           6015,
-          6017,
           6018
         ],
         "allCandidatePorts": [
@@ -3527,7 +3514,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 1개",
-          "포트 6015, 6017, 6018"
+          "포트 6015, 6018"
         ]
       },
       "git": {
@@ -3747,15 +3734,11 @@
             "cwd": "/home/apps/SilverBridgeSky/project-check",
             "script": "/home/apps/SilverBridgeSky/project-check/src/monitor.js",
             "status": "online",
-            "pid": 1923
+            "pid": 2184
           }
         ],
         "docker": [],
-        "ports": [
-          5432,
-          6379,
-          8000
-        ],
+        "ports": [],
         "allCandidatePorts": [
           3000,
           5432,
@@ -3768,7 +3751,7 @@
           "실행 중",
           "PM2 1개",
           "Docker 없음",
-          "포트 5432, 6379, 8000"
+          "포트 확인 불가"
         ]
       },
       "git": {
@@ -3971,8 +3954,7 @@
         "pm2": [],
         "docker": [],
         "ports": [
-          3306,
-          6379
+          3306
         ],
         "allCandidatePorts": [
           3306,
@@ -3985,7 +3967,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 3306, 6379"
+          "포트 3306"
         ]
       },
       "git": {
@@ -4563,18 +4545,17 @@
           {
             "name": "whitehousebe-api-1",
             "image": "whitehousebe-api",
-            "status": "Up 2 days",
+            "status": "Up 2 seconds",
             "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
           },
           {
             "name": "whitehousebe-db-1",
             "image": "postgres:16",
-            "status": "Up 2 days (healthy)",
+            "status": "Up 8 seconds (health: starting)",
             "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
           }
         ],
         "ports": [
-          5432,
           6701
         ],
         "allCandidatePorts": [
@@ -4586,7 +4567,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 2개",
-          "포트 5432, 6701"
+          "포트 6701"
         ]
       },
       "git": {
@@ -4795,7 +4776,6 @@
         "pm2": [],
         "docker": [],
         "ports": [
-          5432,
           6700
         ],
         "allCandidatePorts": [
@@ -4810,7 +4790,7 @@
           "실행 중",
           "PM2 없음",
           "Docker 없음",
-          "포트 5432, 6700"
+          "포트 6700"
         ]
       },
       "git": {
@@ -5016,7 +4996,7 @@
           {
             "name": "whitehousefe-web",
             "image": "whitehousefe-web",
-            "status": "Up 2 days",
+            "status": "Up 8 seconds",
             "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
           }
         ],
@@ -5231,15 +5211,11 @@
         "summary": "PostgreSQL, SQLite 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          5432,
-          8000,
-          8501
-        ],
+        "ports": [],
         "allCandidatePorts": [
           1000,
           2000,
@@ -5251,10 +5227,7 @@
           15000
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 5432, 8000, 8501"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -5315,7 +5288,7 @@
         "분류: AI 서버",
         "기술 추정: Python, Backend, AI",
         "DB 사용 추정: PostgreSQL, SQLite",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 17",
         "Git 상위 계정: gosky(17)"
       ]

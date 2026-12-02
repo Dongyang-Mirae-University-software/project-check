@@ -1,11 +1,11 @@
 # 실행 상태
 
-- 스캔 시각: 2026-12-02 11:08:38 KST
+- 스캔 시각: 2026-12-02 11:15:55 KST
 
 | 프로젝트 | 분류 | 실행 상태 | PM2 | Docker | 포트 |
 | --- | --- | --- | --- | --- | --- |
 | 자료 | 기타 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 |
-| AiSilverBridgeSky | AI 서버 | 실행 중 | 확인 불가 | 확인 불가 | 1280, 3099, 4306, 4747, 8000, 14122 |
+| AiSilverBridgeSky | AI 서버 | 정지 | 확인 불가 | 확인 불가 | 1280, 3099, 4306, 4747, 8000, 14122 |
 | backups | 기타 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 |
 | CharacterAi | AI 서버 | 정지 | 확인 불가 | 확인 불가 | 확인 불가 |
 | ChatSilverBridge | AI 서버 | 실행 중 | 확인 불가 | chatsilverbridge-api-1, chatsilverbridge-mysql-1, chatsilverbridgetest-web-1 | 8010, 8090 |
@@ -28,32 +28,32 @@
 | WhitehouseBE | 백엔드 | 실행 중 | 확인 불가 | whitehousebe-api-1, whitehousebe-db-1 | 5432, 6701, 7084 |
 | WhiteHouseBELJH | 백엔드 | 실행 중 | 확인 불가 | 확인 불가 | 5432, 6700, 6706, 9090, 10000, 18000 |
 | WhitehouseFE | 프론트엔드 | 실행 중 | 확인 불가 | whitehousefe-web | 1024, 1280, 2026, 3000 |
-| xai-credit-scoring_sky | AI 서버 | 실행 중 | 확인 불가 | 확인 불가 | 1000, 2000, 5000, 5432, 8000, 8501, 10150, 15000 |
+| xai-credit-scoring_sky | AI 서버 | 정지 | 확인 불가 | 확인 불가 | 1000, 2000, 5000, 5432, 8000, 8501, 10150, 15000 |
 
 ## 요약
 
 - 자료: 정지 또는 확인 불가
-- AiSilverBridgeSky: 실행 중 / PM2 없음 / Docker 없음 / 포트 8000
+- AiSilverBridgeSky: 정지 또는 확인 불가
 - backups: 정지 또는 확인 불가
 - CharacterAi: 정지 또는 확인 불가
 - ChatSilverBridge: 실행 중 / PM2 없음 / Docker 3개 / 포트 확인 불가
 - ChatSilverBridge-deploy: 실행 중 / PM2 없음 / Docker 없음 / 포트 3306, 3307, 6012, 6015, 6516
 - ChatSilverBridgeTest: 실행 중 / PM2 없음 / Docker 1개 / 포트 확인 불가
 - docs: 정지 또는 확인 불가
-- project-check: 실행 중 / PM2 1개 / Docker 없음 / 포트 1433, 3306, 5432, 6379
+- project-check: 실행 중 / PM2 1개 / Docker 없음 / 포트 1433, 3306
 - RaceRL: 정지 또는 확인 불가
 - RemotionVideo: 정지 또는 확인 불가
 - SilverBridgeAi: 실행 중 / PM2 없음 / Docker 1개 / 포트 확인 불가
-- SilverBridgeAiServer: 실행 중 / PM2 없음 / Docker 1개 / 포트 5432, 6012, 6017, 6019
-- SilverBridgeBe: 실행 중 / PM2 없음 / Docker 없음 / 포트 5432, 6011, 6013, 6014, 6015, 6379, 6510, 6511, 6513, 6514
-- SilverBridgeFe: 실행 중 / PM2 없음 / Docker 없음 / 포트 6000, 6010, 6015, 6510, 8000
+- SilverBridgeAiServer: 실행 중 / PM2 없음 / Docker 1개 / 포트 6012, 6019
+- SilverBridgeBe: 실행 중 / PM2 없음 / Docker 없음 / 포트 6011, 6013, 6014, 6015, 6510, 6511, 6513, 6514
+- SilverBridgeFe: 실행 중 / PM2 없음 / Docker 없음 / 포트 6000, 6010, 6015, 6510
 - SilverBridgeJH: 정지 또는 확인 불가
-- SilverBridgeReservation: 실행 중 / PM2 없음 / Docker 1개 / 포트 6015, 6017, 6018
-- SilverBridgeSky: 실행 중 / PM2 1개 / Docker 없음 / 포트 5432, 6379, 8000
-- SilverBridgeSSOBe: 실행 중 / PM2 없음 / Docker 없음 / 포트 3306, 6379
+- SilverBridgeReservation: 실행 중 / PM2 없음 / Docker 1개 / 포트 6015, 6018
+- SilverBridgeSky: 실행 중 / PM2 1개 / Docker 없음 / 포트 확인 불가
+- SilverBridgeSSOBe: 실행 중 / PM2 없음 / Docker 없음 / 포트 3306
 - SilverBridgeStreamTestFe: 실행 중 / PM2 없음 / Docker 없음 / 포트 6018
 - TestSilverBridge: 정지 또는 확인 불가
-- WhitehouseBE: 실행 중 / PM2 없음 / Docker 2개 / 포트 5432, 6701
-- WhiteHouseBELJH: 실행 중 / PM2 없음 / Docker 없음 / 포트 5432, 6700
+- WhitehouseBE: 실행 중 / PM2 없음 / Docker 2개 / 포트 6701
+- WhiteHouseBELJH: 실행 중 / PM2 없음 / Docker 없음 / 포트 6700
 - WhitehouseFE: 실행 중 / PM2 없음 / Docker 1개 / 포트 확인 불가
-- xai-credit-scoring_sky: 실행 중 / PM2 없음 / Docker 없음 / 포트 5432, 8000, 8501
+- xai-credit-scoring_sky: 정지 또는 확인 불가
