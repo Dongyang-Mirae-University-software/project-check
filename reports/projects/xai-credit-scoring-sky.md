@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/xai-credit-scoring_sky`
 - 분류: AI 서버
-- 점검 시각: 2026-12-04 08:54:55 KST
+- 점검 시각: 2026-12-04 09:25:01 KST
 
 ## 추정 기술 스택
 
