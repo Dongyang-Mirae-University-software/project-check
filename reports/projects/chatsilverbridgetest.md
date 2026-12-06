@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/ChatSilverBridgeTest`
 - 분류: 프론트엔드
-- 점검 시각: 2026-12-06 09:34:15 KST
+- 점검 시각: 2026-12-06 10:04:20 KST
 
 ## 추정 기술 스택
 
