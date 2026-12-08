@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/CharacterAi`
 - 분류: AI 서버
-- 점검 시각: 2026-12-08 16:19:44 KST
+- 점검 시각: 2026-12-08 16:49:50 KST
 
 ## 추정 기술 스택
 
