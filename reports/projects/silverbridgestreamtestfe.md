@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeStreamTestFe`
 - 분류: 프론트엔드
-- 점검 시각: 2026-12-11 08:32:04 KST
+- 점검 시각: 2026-12-11 09:02:10 KST
 
 ## 추정 기술 스택
 
