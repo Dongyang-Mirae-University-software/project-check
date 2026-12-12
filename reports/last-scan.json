@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-12T01:36:55.972Z",
-  "generatedAtKst": "2026-12-12 10:36:55 KST",
+  "generatedAt": "2026-12-12T02:07:01.634Z",
+  "generatedAtKst": "2026-12-12 11:07:01 KST",
   "summary": {
     "total": 25,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 10307
+          "count": 10308
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 10375
+      "count": 10376
     },
     {
       "name": "skarndaudwls1",
@@ -921,19 +921,19 @@
           {
             "name": "chatsilverbridge-api-1",
             "image": "chatsilverbridge-api:latest",
-            "status": "Up 9 days",
+            "status": "Up 10 days",
             "ports": "127.0.0.1:6012->6012/tcp"
           },
           {
             "name": "chatsilverbridge-mysql-1",
             "image": "mysql:8.0",
-            "status": "Up 9 days (healthy)",
+            "status": "Up 10 days (healthy)",
             "ports": "33060/tcp, 127.0.0.1:3307->3306/tcp"
           },
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 9 days",
+            "status": "Up 10 days",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1319,7 +1319,7 @@
           {
             "name": "chatsilverbridgetest-web-1",
             "image": "chatsilverbridgetest-web",
-            "status": "Up 9 days",
+            "status": "Up 10 days",
             "ports": "0.0.0.0:6516->6516/tcp, [::]:6516->6516/tcp"
           }
         ],
@@ -1755,22 +1755,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 10170,
+        "commitCount": 10171,
         "authors": [
           {
-            "count": 10170,
+            "count": 10171,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "227105d7a0",
+          "hash": "0d9ade655b",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-12T10:06:54+09:00",
+          "date": "2026-12-12T10:36:59+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 10170개 커밋, 상위 계정: gosky(10170), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 10171개 커밋, 상위 계정: gosky(10171), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -1811,8 +1811,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 10170",
-        "Git 상위 계정: gosky(10170)"
+        "Git 커밋 수: 10171",
+        "Git 상위 계정: gosky(10171)"
       ]
     },
     {
@@ -3496,7 +3496,7 @@
           {
             "name": "silverbridgereservation-reservation-api-1",
             "image": "silverbridgereservation-reservation-api",
-            "status": "Up 9 days",
+            "status": "Up 10 days",
             "ports": "127.0.0.1:6015->6015/tcp"
           }
         ],
@@ -4547,13 +4547,13 @@
           {
             "name": "whitehousebe-api-1",
             "image": "whitehousebe-api",
-            "status": "Up 9 days",
+            "status": "Up 10 days",
             "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
           },
           {
             "name": "whitehousebe-db-1",
             "image": "postgres:16",
-            "status": "Up 9 days (healthy)",
+            "status": "Up 10 days (healthy)",
             "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
           }
         ],
@@ -4998,7 +4998,7 @@
           {
             "name": "whitehousefe-web",
             "image": "whitehousefe-web",
-            "status": "Up 9 days",
+            "status": "Up 10 days",
             "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
           }
         ],
