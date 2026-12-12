@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/WhitehouseFE`
 - 분류: 프론트엔드
-- 점검 시각: 2026-12-13 01:39:46 KST
+- 점검 시각: 2026-12-13 02:09:52 KST
 
 ## 추정 기술 스택
 
