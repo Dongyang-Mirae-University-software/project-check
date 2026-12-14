@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeAiServer`
 - 분류: AI 서버
-- 점검 시각: 2026-12-14 15:19:14 KST
+- 점검 시각: 2026-12-14 15:49:20 KST
 
 ## 추정 기술 스택
 
