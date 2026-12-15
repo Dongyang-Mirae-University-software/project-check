@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-15T21:57:01.341Z",
-  "generatedAtKst": "2026-12-16 06:57:01 KST",
+  "generatedAt": "2026-12-15T22:27:07.596Z",
+  "generatedAtKst": "2026-12-16 07:27:07 KST",
   "summary": {
     "total": 27,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 10491
+          "count": 10492
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 10559
+      "count": 10560
     },
     {
       "name": "skarndaudwls1",
@@ -1724,7 +1724,7 @@
       "recentFiles": [
         {
           "path": "Trump/apps/news_server/data/news.json",
-          "modifiedAt": "2026-12-15T21:56:00.091Z"
+          "modifiedAt": "2026-12-15T22:26:17.724Z"
         },
         {
           "path": "파이썬 수업 강의/index.html",
@@ -1955,22 +1955,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 10354,
+        "commitCount": 10355,
         "authors": [
           {
-            "count": 10354,
+            "count": 10355,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "88dbb1bb68",
+          "hash": "6f987e1b52",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-16T06:26:59+09:00",
+          "date": "2026-12-16T06:57:05+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 10354개 커밋, 상위 계정: gosky(10354), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 10355개 커밋, 상위 계정: gosky(10355), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -2011,8 +2011,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 10354",
-        "Git 상위 계정: gosky(10354)"
+        "Git 커밋 수: 10355",
+        "Git 상위 계정: gosky(10355)"
       ]
     },
     {
@@ -5371,7 +5371,7 @@
           {
             "name": "xai-mlflow",
             "image": "ghcr.io/mlflow/mlflow:v2.22.0",
-            "status": "Up 16 hours (healthy)",
+            "status": "Up 17 hours (healthy)",
             "ports": "127.0.0.1:6006->5000/tcp"
           },
           {
