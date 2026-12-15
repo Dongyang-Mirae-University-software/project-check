@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/ChatSilverBridge-deploy`
 - 분류: DB
-- 점검 시각: 2026-12-15 14:23:32 KST
+- 점검 시각: 2026-12-15 14:53:37 KST
 
 ## 추정 기술 스택
 
@@ -33,7 +33,7 @@
 
 ## 주요 폴더 구조
 
-- 파일 개수: 188
+- 파일 개수: 177
 - 디렉토리 개수: 8
 - 주요 폴더: backup, mysql-data
 - 주요 경로: 확인 불가
@@ -57,14 +57,14 @@
 
 ## 최근 수정 파일
 
+- mysql-data/ibdata1 (2026-12-15 14:47:33 KST)
+- mysql-data/ib_buffer_pool (2026-12-15 14:47:33 KST)
+- mysql-data/binlog.000005 (2026-12-15 14:47:33 KST)
 - mysql-data/#innodb_redo/#ib_redo9 (2026-12-02 11:17:48 KST)
 - mysql-data/#ib_16384_0.dblwr (2026-12-02 11:17:48 KST)
 - mysql-data/undo_001 (2026-12-02 11:17:48 KST)
 - mysql-data/undo_002 (2026-12-02 11:17:48 KST)
 - mysql-data/mysql.ibd (2026-12-02 11:15:48 KST)
-- mysql-data/ibtmp1 (2026-12-02 11:15:47 KST)
-- mysql-data/#innodb_temp/temp_1.ibt (2026-12-02 11:15:46 KST)
-- mysql-data/#innodb_temp/temp_10.ibt (2026-12-02 11:15:46 KST)
 
 ## 점검 결과 요약
 
