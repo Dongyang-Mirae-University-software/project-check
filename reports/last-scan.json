@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-15T05:53:36.817Z",
-  "generatedAtKst": "2026-12-15 14:53:36 KST",
+  "generatedAt": "2026-12-15T06:23:42.267Z",
+  "generatedAtKst": "2026-12-15 15:23:42 KST",
   "summary": {
     "total": 27,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 10459
+          "count": 10460
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 10527
+      "count": 10528
     },
     {
       "name": "skarndaudwls1",
@@ -562,7 +562,7 @@
         }
       ],
       "structure": {
-        "fileCount": 1,
+        "fileCount": 2,
         "dirCount": 0,
         "mainFolders": [],
         "majorPaths": []
@@ -594,6 +594,10 @@
         "summary": "Git 저장소 아님"
       },
       "recentFiles": [
+        {
+          "path": "nginx-dongyang.gosky.kr.20261215.bak",
+          "modifiedAt": "2026-12-15T06:16:01.409Z"
+        },
         {
           "path": "prod-20261123-before.sql.gz",
           "modifiedAt": "2026-11-23T07:13:22.824Z"
@@ -1720,7 +1724,7 @@
       "recentFiles": [
         {
           "path": "Trump/apps/news_server/data/news.json",
-          "modifiedAt": "2026-12-15T05:51:44.489Z"
+          "modifiedAt": "2026-12-15T06:20:57.684Z"
         },
         {
           "path": "파이썬 수업 강의/index.html",
@@ -1951,22 +1955,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 10322,
+        "commitCount": 10323,
         "authors": [
           {
-            "count": 10322,
+            "count": 10323,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "e761b0c6e5",
+          "hash": "39f8524610",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-15T14:23:35+09:00",
+          "date": "2026-12-15T14:53:40+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 10322개 커밋, 상위 계정: gosky(10322), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 10323개 커밋, 상위 계정: gosky(10323), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -2007,8 +2011,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 10322",
-        "Git 상위 계정: gosky(10322)"
+        "Git 커밋 수: 10323",
+        "Git 상위 계정: gosky(10323)"
       ]
     },
     {
@@ -5367,7 +5371,7 @@
           {
             "name": "xai-mlflow",
             "image": "ghcr.io/mlflow/mlflow:v2.22.0",
-            "status": "Up 2 minutes (healthy)",
+            "status": "Up 32 minutes (healthy)",
             "ports": "127.0.0.1:6006->5000/tcp"
           },
           {
