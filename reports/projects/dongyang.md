@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/dongyang`
 - 분류: 백엔드
-- 점검 시각: 2026-12-21 18:27:40 KST
+- 점검 시각: 2026-12-21 18:57:47 KST
 
 ## 추정 기술 스택
 
@@ -67,7 +67,7 @@
 
 ## 최근 수정 파일
 
-- Trump/apps/news_server/data/news.json (2026-12-21 18:26:20 KST)
+- Trump/apps/news_server/data/news.json (2026-12-21 18:56:19 KST)
 - 파이썬 수업 강의/index.html (2026-10-11 19:15:13 KST)
 - 파이썬 수업 강의/06_이진 탐색.pdf (2026-10-11 18:54:19 KST)
 - 파이썬 수업 강의/code_template.py (2026-10-11 18:54:19 KST)
