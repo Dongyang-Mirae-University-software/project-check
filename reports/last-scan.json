@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-22T05:32:03.117Z",
-  "generatedAtKst": "2026-12-22 14:32:03 KST",
+  "generatedAt": "2026-12-22T06:02:08.795Z",
+  "generatedAtKst": "2026-12-22 15:02:08 KST",
   "summary": {
     "total": 27,
     "frontend": 4,
@@ -10,8 +10,8 @@
     "ai": 7,
     "db": 12,
     "gitRepos": 16,
-    "running": 10,
-    "stopped": 17
+    "running": 4,
+    "stopped": 23
   },
   "gitAuthors": [
     {
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 10793
+          "count": 10794
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 10861
+      "count": 10862
     },
     {
       "name": "skarndaudwls1",
@@ -1681,15 +1681,11 @@
         "summary": "Redis, PostgreSQL 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "확인 불가",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          11001,
-          11002,
-          11004
-        ],
+        "ports": [],
         "allCandidatePorts": [
           1260,
           3000,
@@ -1707,10 +1703,7 @@
           25000
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 11001, 11002, 11004"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -1724,7 +1717,7 @@
       "recentFiles": [
         {
           "path": "Trump/apps/news_server/data/news.json",
-          "modifiedAt": "2026-12-22T05:31:47.012Z"
+          "modifiedAt": "2026-12-22T05:51:40.775Z"
         },
         {
           "path": "파이썬 수업 강의/index.html",
@@ -1759,7 +1752,7 @@
         "분류: 백엔드",
         "기술 추정: Node.js, React, Vue, Vite, Prisma, Express, Next.js, express, Frontend, Backend, AI",
         "DB 사용 추정: Redis, PostgreSQL",
-        "실행 상태: 실행 중",
+        "실행 상태: 확인 불가",
         "Git 저장소: 아님"
       ]
     },
@@ -1955,22 +1948,22 @@
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 10656,
+        "commitCount": 10657,
         "authors": [
           {
-            "count": 10656,
+            "count": 10657,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "d8be6acc07",
+          "hash": "6c68df7127",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-22T14:02:01+09:00",
+          "date": "2026-12-22T14:32:07+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 10656개 커밋, 상위 계정: gosky(10656), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 10657개 커밋, 상위 계정: gosky(10657), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -2011,8 +2004,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 10656",
-        "Git 상위 계정: gosky(10656)"
+        "Git 커밋 수: 10657",
+        "Git 상위 계정: gosky(10657)"
       ]
     },
     {
@@ -3197,13 +3190,11 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          6000
-        ],
+        "ports": [],
         "allCandidatePorts": [
           1200,
           1900,
@@ -3220,10 +3211,7 @@
           60836
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 6000"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -3314,7 +3302,7 @@
         "분류: 프론트엔드",
         "기술 추정: Node.js, React, Next.js, Vite, Frontend",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 2231",
         "Git 상위 계정: YUNA0222(1400), yuna0222(656), skarndaudwls1(402)"
       ]
@@ -4682,36 +4670,18 @@
         "summary": "PostgreSQL 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "whitehousebe-api-1",
-            "image": "whitehousebe-api",
-            "status": "Up 2 weeks",
-            "ports": "0.0.0.0:6701->6701/tcp, [::]:6701->6701/tcp"
-          },
-          {
-            "name": "whitehousebe-db-1",
-            "image": "postgres:16",
-            "status": "Up 2 weeks (healthy)",
-            "ports": "0.0.0.0:6705->5432/tcp, [::]:6705->5432/tcp"
-          }
-        ],
-        "ports": [
-          6701
-        ],
+        "docker": [],
+        "ports": [],
         "allCandidatePorts": [
           5432,
           6701,
           7084
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 2개",
-          "포트 6701"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -4777,7 +4747,7 @@
         "분류: 백엔드",
         "기술 추정: Java, Spring, Frontend, Backend",
         "DB 사용 추정: PostgreSQL",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 49",
         "Git 상위 계정: YUNA0222(41), YUNA0222(8)"
       ]
@@ -4915,13 +4885,11 @@
         "summary": "PostgreSQL 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
         "docker": [],
-        "ports": [
-          6700
-        ],
+        "ports": [],
         "allCandidatePorts": [
           5432,
           6700,
@@ -4931,10 +4899,7 @@
           18000
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 없음",
-          "포트 6700"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -4995,7 +4960,7 @@
         "분류: 백엔드",
         "기술 추정: Java, Spring, Backend",
         "DB 사용 추정: PostgreSQL",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 15",
         "Git 상위 계정: Jaehe-he(15)"
       ]
@@ -5133,17 +5098,10 @@
         "summary": "DB 사용 흔적 없음"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "정지",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "whitehousefe-web",
-            "image": "whitehousefe-web",
-            "status": "Up 2 weeks",
-            "ports": "0.0.0.0:6700->3000/tcp, [::]:6700->3000/tcp"
-          }
-        ],
+        "docker": [],
         "ports": [],
         "allCandidatePorts": [
           1024,
@@ -5152,10 +5110,7 @@
           3000
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 1개",
-          "포트 확인 불가"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -5221,7 +5176,7 @@
         "분류: 프론트엔드",
         "기술 추정: React, Next.js, Node.js, Frontend",
         "DB 사용 흔적 없음",
-        "실행 상태: 실행 중",
+        "실행 상태: 정지",
         "Git 커밋 수: 138",
         "Git 상위 계정: skarndaudwls1(63), skarndaudwls1(24)"
       ]
@@ -5364,32 +5319,11 @@
         "summary": "SQLite, PostgreSQL 사용 추정"
       },
       "runtime": {
-        "status": "실행 중",
-        "running": true,
+        "status": "확인 불가",
+        "running": false,
         "pm2": [],
-        "docker": [
-          {
-            "name": "xai-mlflow",
-            "image": "ghcr.io/mlflow/mlflow:v2.22.0",
-            "status": "Up 7 days (healthy)",
-            "ports": "127.0.0.1:6006->5000/tcp"
-          },
-          {
-            "name": "xai-credit-scoring-dashboard-1",
-            "image": "xai-credit-scoring-dashboard",
-            "status": "Up 10 days",
-            "ports": "127.0.0.1:6021->8501/tcp"
-          },
-          {
-            "name": "xai-credit-scoring-api-1",
-            "image": "xai-credit-scoring-api",
-            "status": "Up 10 days",
-            "ports": "127.0.0.1:6020->8000/tcp"
-          }
-        ],
-        "ports": [
-          6006
-        ],
+        "docker": [],
+        "ports": [],
         "allCandidatePorts": [
           1000,
           1096,
@@ -5450,10 +5384,7 @@
           65290
         ],
         "summary": [
-          "실행 중",
-          "PM2 없음",
-          "Docker 3개",
-          "포트 6006"
+          "정지 또는 확인 불가"
         ]
       },
       "git": {
@@ -5502,7 +5433,7 @@
         "분류: AI 서버",
         "기술 추정: Python, FastAPI, Uvicorn, Pydantic, fastapi, Frontend, Backend, AI",
         "DB 사용 추정: SQLite, PostgreSQL",
-        "실행 상태: 실행 중",
+        "실행 상태: 확인 불가",
         "Git 저장소: 아님"
       ]
     },

@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/dongyang`
 - 분류: 백엔드
-- 점검 시각: 2026-12-22 14:32:03 KST
+- 점검 시각: 2026-12-22 15:02:09 KST
 
 ## 추정 기술 스택
 
@@ -56,7 +56,7 @@
 
 ## 실행 상태
 
-- 상태: 실행 중
+- 상태: 확인 불가
 - 관련 포트: 1260, 3000, 4000, 4747, 5432, 6379, 8192, 8765, 8888, 11001, 11002, 11004, 16384, 25000
 - 관련 Docker 컨테이너: 확인 불가
 - 관련 PM2 프로세스: 확인 불가
@@ -67,7 +67,7 @@
 
 ## 최근 수정 파일
 
-- Trump/apps/news_server/data/news.json (2026-12-22 14:31:47 KST)
+- Trump/apps/news_server/data/news.json (2026-12-22 14:51:40 KST)
 - 파이썬 수업 강의/index.html (2026-10-11 19:15:13 KST)
 - 파이썬 수업 강의/06_이진 탐색.pdf (2026-10-11 18:54:19 KST)
 - 파이썬 수업 강의/code_template.py (2026-10-11 18:54:19 KST)
@@ -81,5 +81,5 @@
 - 분류: 백엔드
 - 기술 추정: Node.js, React, Vue, Vite, Prisma, Express, Next.js, express, Frontend, Backend, AI
 - DB 사용 추정: Redis, PostgreSQL
-- 실행 상태: 실행 중
+- 실행 상태: 확인 불가
 - Git 저장소: 아님
