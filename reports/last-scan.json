@@ -1,8 +1,8 @@
 {
   "workspaceRoot": "/home/apps/SilverBridgeSky",
   "projectCheckDir": "/home/apps/SilverBridgeSky/project-check",
-  "generatedAt": "2026-12-22T06:02:08.795Z",
-  "generatedAtKst": "2026-12-22 15:02:08 KST",
+  "generatedAt": "2026-12-22T06:32:13.094Z",
+  "generatedAtKst": "2026-12-22 15:32:13 KST",
   "summary": {
     "total": 27,
     "frontend": 4,
@@ -19,7 +19,7 @@
       "emails": [
         {
           "email": "lovesky00317@gmail.com",
-          "count": 10794
+          "count": 10795
         },
         {
           "email": "gosky@gosky.kr",
@@ -30,7 +30,7 @@
           "count": 17
         }
       ],
-      "count": 10862
+      "count": 10863
     },
     {
       "name": "skarndaudwls1",
@@ -1916,7 +1916,6 @@
         ],
         "docker": [],
         "ports": [
-          1433,
           3306
         ],
         "allCandidatePorts": [
@@ -1942,28 +1941,28 @@
           "실행 중",
           "PM2 1개",
           "Docker 없음",
-          "포트 1433, 3306"
+          "포트 3306"
         ]
       },
       "git": {
         "isRepo": true,
         "branch": "main",
-        "commitCount": 10657,
+        "commitCount": 10658,
         "authors": [
           {
-            "count": 10657,
+            "count": 10658,
             "name": "gosky",
             "email": "lovesky00317@gmail.com"
           }
         ],
         "latestCommit": {
-          "hash": "6c68df7127",
+          "hash": "bcd390d1a3",
           "author": "gosky",
           "email": "lovesky00317@gmail.com",
-          "date": "2026-12-22T14:32:07+09:00",
+          "date": "2026-12-22T15:02:11+09:00",
           "subject": "docs: 프로젝트 상태 리포트 갱신"
         },
-        "summary": "총 10657개 커밋, 상위 계정: gosky(10657), 최근: docs: 프로젝트 상태 리포트 갱신"
+        "summary": "총 10658개 커밋, 상위 계정: gosky(10658), 최근: docs: 프로젝트 상태 리포트 갱신"
       },
       "recentFiles": [
         {
@@ -2004,8 +2003,8 @@
         "기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI",
         "DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle",
         "실행 상태: 실행 중",
-        "Git 커밋 수: 10657",
-        "Git 상위 계정: gosky(10657)"
+        "Git 커밋 수: 10658",
+        "Git 상위 계정: gosky(10658)"
       ]
     },
     {

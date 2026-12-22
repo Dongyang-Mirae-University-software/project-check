@@ -1,6 +1,6 @@
 # 실행 상태
 
-- 스캔 시각: 2026-12-22 15:02:11 KST
+- 스캔 시각: 2026-12-22 15:32:16 KST
 
 | 프로젝트 | 분류 | 실행 상태 | PM2 | Docker | 포트 |
 | --- | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@
 - ChatSilverBridgeTest: 정지 또는 확인 불가
 - docs: 정지 또는 확인 불가
 - dongyang: 정지 또는 확인 불가
-- project-check: 실행 중 / PM2 1개 / Docker 없음 / 포트 1433, 3306
+- project-check: 실행 중 / PM2 1개 / Docker 없음 / 포트 3306
 - RaceRL: 정지 또는 확인 불가
 - RemotionVideo: 정지 또는 확인 불가
 - SilverBridgeAi: 정지 또는 확인 불가
