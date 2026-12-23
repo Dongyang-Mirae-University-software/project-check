@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/project-check`
 - 분류: 백엔드
-- 점검 시각: 2026-12-23 10:34:43 KST
+- 점검 시각: 2026-12-23 11:04:47 KST
 
 ## 추정 기술 스택
 
@@ -63,10 +63,10 @@
 ## Git 커밋 현황
 
 - 브랜치: main
-- 총 커밋 수: 10696
+- 총 커밋 수: 10697
 - 계정별 커밋 수:
-  - gosky <lovesky00317@gmail.com>: 10696
-- 최근 커밋: 797229f18a / gosky <lovesky00317@gmail.com> / docs: 프로젝트 상태 리포트 갱신
+  - gosky <lovesky00317@gmail.com>: 10697
+- 최근 커밋: 116348eaab / gosky <lovesky00317@gmail.com> / docs: 프로젝트 상태 리포트 갱신
 
 ## 최근 수정 파일
 
@@ -85,5 +85,5 @@
 - 기술 추정: Python, Node.js, React, Vue, Next.js, Vite, fastapi, express, Backend, AI
 - DB 사용 추정: MySQL, PostgreSQL, MongoDB, Redis, SQLite, MSSQL, Oracle
 - 실행 상태: 실행 중
-- Git 커밋 수: 10696
-- Git 상위 계정: gosky(10696)
+- Git 커밋 수: 10697
+- Git 상위 계정: gosky(10697)
