@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/ChatSilverBridge-deploy`
 - 분류: DB
-- 점검 시각: 2026-12-26 18:16:45 KST
+- 점검 시각: 2026-12-26 18:46:49 KST
 
 ## 추정 기술 스택
 
