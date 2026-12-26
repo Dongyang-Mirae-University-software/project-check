@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/ChatSilverBridge`
 - 분류: AI 서버
-- 점검 시각: 2026-12-26 20:47:04 KST
+- 점검 시각: 2026-12-26 21:17:08 KST
 
 ## 추정 기술 스택
 
