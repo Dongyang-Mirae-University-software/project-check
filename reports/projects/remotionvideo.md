@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/RemotionVideo`
 - 분류: 백엔드
-- 점검 시각: 2026-12-27 12:49:17 KST
+- 점검 시각: 2026-12-27 13:19:21 KST
 
 ## 추정 기술 스택
 
