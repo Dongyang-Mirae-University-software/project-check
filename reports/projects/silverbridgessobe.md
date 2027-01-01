@@ -2,7 +2,7 @@
 
 - 경로: `/home/apps/SilverBridgeSky/SilverBridgeSSOBe`
 - 분류: 백엔드
-- 점검 시각: 2027-01-01 17:06:22 KST
+- 점검 시각: 2027-01-01 17:36:26 KST
 
 ## 추정 기술 스택
 
